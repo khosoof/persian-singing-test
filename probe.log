@@ -1,0 +1,4 @@
+song_plain_female submit 200 {"data":{"task_id":"e0528603-f238-48b6-a30f-89c547f0074d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233033120,"extra":null}
+song_plain_female took 432 s; audio 60.0 s; rms 0.1524 ; heard: موسیقی بیاتا برافشانی می در ساغر اندازی
+song_plain_male submit 200 {"data":{"task_id":"fe3af34d-2c29-4ecd-b82b-eaabf098132f","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233480956,"extra":null}
+song_plain_male took 371 s; audio 60.0 s; rms 0.1339 ; heard: موسیقی بیاتا براف شانی ما نی در سا هر اندازیم
