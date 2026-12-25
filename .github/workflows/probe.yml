@@ -1,0 +1,41 @@
+name: probe
+on: { push: { branches: [main] }, workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env: { TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "false", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: acestep-v15-turbo }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: prepare
+        run: |
+          mkdir -p /tmp/out; { nproc; free -m; df -h /; } | tee /tmp/out/machine.txt
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo fallocate -l 16G /swap2; sudo chmod 600 /swap2; sudo mkswap /swap2; sudo swapon /swap2
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libsndfile1
+      - name: install
+        run: |
+          set -o pipefail
+          {
+          pip install -q torch==2.10.0 torchvision==0.25.0 torchaudio==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+          git clone -q --depth 1 https://github.com/ACE-Step/ACE-Step-1.5 $HOME/ace
+          python -c '
+          import tomllib, os
+          skip = ("torch=", "torch>", "torchvision", "torchaudio", "mlx", "nano-vllm")
+          d = tomllib.load(open(os.path.expanduser("~/ace/pyproject.toml"), "rb"))["project"]["dependencies"]
+          print("\n".join(x for x in d if not x.startswith(skip)))' > /tmp/req.txt
+          pip install -q -r /tmp/req.txt
+          pip install -q sherpa-onnx httpx soundfile
+          } 2>&1 | tee /tmp/ace.log
+      - name: run
+        run: |
+          (cd $HOME/ace && PYTHONPATH=. nohup python -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &)
+          for i in $(seq 1 180); do curl -sf http://127.0.0.1:8001/health > /dev/null && break; sleep 10; done
+          python probe.py
+      - if: failure()
+        run: |
+          tail -n 250 /tmp/ace.log > /tmp/out/ace.log; echo failed > /tmp/out/status.txt; cd /tmp/out; rm -rf .git; git init -q -b results; git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm failed; git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" results
