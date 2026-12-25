@@ -12,10 +12,7 @@ def log(*a):
 
 
 def publish(status):
-    (OUT / "status.txt").write_text(status + "\n")
-    subprocess.run("tail -n 250 /tmp/ace.log > /tmp/out/ace.log; free -m > /tmp/out/mem.txt; rm -rf /tmp/pub; cp -r /tmp/out /tmp/pub; cd /tmp/pub; git init -q -b results; git add -A; "
-                   "git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm results; "
-                   'git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" results', shell=True)
+    subprocess.run(["bash", "publish.sh", status])
 
 
 ear = None

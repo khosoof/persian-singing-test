@@ -32,10 +32,15 @@ jobs:
           } 2>&1 | tee /tmp/ace.log
       - name: run
         run: |
-          (cd $HOME/ace && PYTHONPATH=. nohup python -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &)
-          for i in $(seq 1 180); do curl -sf http://127.0.0.1:8001/health > /dev/null && break; sleep 10; done
-          python probe.py
-      - if: failure()
-        run: |
-          tail -n 250 /tmp/ace.log > /tmp/out/ace.log; echo failed > /tmp/out/status.txt; cd /tmp/out; rm -rf .git; git init -q -b results; git add -A
-          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm failed; git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" results
+          # half precision on CPU: the default float32 does not fit in a free runner
+          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.bfloat16/' $HOME/ace/acestep/core/generation/handler/init_service_orchestrator.py
+          git -C $HOME/ace diff --stat
+          export OMP_NUM_THREADS=3 MKL_NUM_THREADS=3
+          (while sleep 120; do bash publish.sh running; done) &
+          PY=$(which python); cd $HOME/ace
+          sudo -E systemd-run --scope -p MemoryMax=12G -p MemorySwapMax=14G --uid=$(id -u) env PATH="$PATH" HOME="$HOME" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" PYTHONPATH=. nice -n 10 $PY -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &
+          cd $GITHUB_WORKSPACE
+          for i in $(seq 1 120); do curl -sf http://127.0.0.1:8001/health > /dev/null && break; pgrep -f acestep.api_server >/dev/null || [ $i -lt 6 ] || { echo "server died"; exit 1; }; sleep 10; done
+          timeout 18000 python probe.py
+      - if: always()
+        run: bash publish.sh "finished ${{ job.status }}"
