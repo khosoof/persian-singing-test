@@ -1,0 +1,388 @@
+b_execution_runtime.py", line 78, in _blocking_generate
+    return build_blocking_result_fn(selected_handler, selected_model_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api_server.py", line 239, in _build_blocking_result
+    return run_blocking_generate(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_blocking_generation.py", line 173, in run_blocking_generate
+    result = run_generation_with_optional_sequential_cover_mode(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_generation_runtime.py", line 96, in run_generation_with_optional_sequential_cover_mode
+    raise RuntimeError(f"Music generation failed: {result.error or result.status_message}")
+RuntimeError: Music generation failed: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+
+INFO:     127.0.0.1:52248 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52256 - "POST /release_task HTTP/1.1" 200 OK
+2026-12-25 21:20:17.489 +00:00 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=False, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-25 21:20:17.490 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-25 21:20:17.490 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-25 21:20:17.542 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-25 21:20:17.629 +00:00 | INFO     | acestep.core.generation.handler.progress:_start_diffusion_progress_estimator:179 - [progress] No timing history — using fallback estimate (2.5s/step for batch_size=1).  This will self-calibrate after the first generation.
+2026-12-25 21:20:17.733 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-25 21:20:17.733 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-25 21:20:17.734 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-25 21:20:17.734 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Fill the audio semantic mask based on the given conditions:
+
+# Caption
+gentle santur and setar with soft string pad, persian, slow, delicate, romantic, spacious, underscore, no drums, instrumental
+
+# Metas
+- bpm: 66
+- timesignature: N/A
+- keyscale: N/A
+- duration: 60 seconds
+<|endoftext|>
+
+2026-12-25 21:20:17.734 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-25 21:20:17.734 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+en
+
+# Lyric
+[Instrumental]<|endoftext|>
+2026-12-25 21:20:17.734 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-25 21:20:17.763 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+[API Server] LLM unavailable, auto-disabling: use_cot_caption=True->False, use_cot_language=False->False
+INFO:     127.0.0.1:41686 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:20:28.708 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-25 21:20:28.708 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+INFO:     127.0.0.1:43892 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40566 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34440 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40976 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33318 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48552 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58132 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50930 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56684 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36704 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:22:13.836 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+INFO:     127.0.0.1:39774 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60562 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45066 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41410 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38034 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36512 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52546 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39868 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34132 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57138 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58388 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:23:58.324 +00:00 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+INFO:     127.0.0.1:48308 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60572 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60106 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45256 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39920 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58568 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57232 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40478 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45598 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32942 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48824 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35738 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49920 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37680 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44804 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42038 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56118 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43924 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56736 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42782 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56540 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39448 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59338 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48656 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55124 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58106 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46940 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34158 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48812 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34104 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47192 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59920 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51812 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38126 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46128 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:30:17.636 +00:00 | ERROR    | acestep.core.generation.handler.generate_music_execute:_run_generate_music_service_with_progress:148 - [generate_music] service_generate exceeded 600s timeout (batch=1, steps=8, duration=60.0s).  The CUDA operation may still be running in the background.
+2026-12-25 21:30:17.637 +00:00 | ERROR    | acestep.core.generation.handler.generate_music:generate_music:522 - [generate_music] Generation failed
+Traceback (most recent call last):
+
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x7faaf68607c0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x7faaf68604a0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+    │    │        │    └ (<weakref at 0x7faab30c6a70; to 'ThreadPoolExecutor' at 0x7faab34fb260>, <_queue.SimpleQueue object at 0x7faab3e63560>, None,...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+    │    └ <function _worker at 0x7faad0e1b560>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x7faad0e1b6a0>
+    └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd109c40>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd109c40>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd109c40>
+             │    └ <function run_one_job_runtime.<locals>._blocking_generate at 0x7faa0c13fce0>
+             └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd109c40>
+
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 78, in _blocking_generate
+    return build_blocking_result_fn(selected_handler, selected_model_name)
+           │                        │                 └ 'acestep-v15-turbo'
+           │                        └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+           └ <function create_app.<locals>.lifespan.<locals>._run_one_job.<locals>._build_blocking_result at 0x7faa0c13fba0>
+
+  File "/home/runner/ace/acestep/api_server.py", line 239, in _build_blocking_result
+    return run_blocking_generate(
+           └ <function run_blocking_generate at 0x7faad1c53d80>
+
+  File "/home/runner/ace/acestep/api/job_blocking_generation.py", line 173, in run_blocking_generate
+    result = run_generation_with_optional_sequential_cover_mode(
+             └ <function run_generation_with_optional_sequential_cover_mode at 0x7faab316e5c0>
+
+  File "/home/runner/ace/acestep/api/job_generation_runtime.py", line 87, in run_generation_with_optional_sequential_cover_mode
+    result = generate_music_fn(
+             └ <function generate_music at 0x7faab31519e0>
+
+  File "/home/runner/ace/acestep/inference.py", line 916, in generate_music
+    result = dit_handler.generate_music(**filtered_generate_kwargs)
+             │           │                └ {'captions': 'gentle santur and setar with soft string pad, persian, slow, delicate, romantic, spacious, underscore, no drums...
+             │           └ <function GenerateMusicMixin.generate_music at 0x7faacf9b0180>
+             └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+
+> File "/home/runner/ace/acestep/core/generation/handler/generate_music.py", line 424, in generate_music
+    service_run = self._run_generate_music_service_with_progress(
+                  │    └ <function GenerateMusicExecuteMixin._run_generate_music_service_with_progress at 0x7faacf9b04a0>
+                  └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+
+  File "/home/runner/ace/acestep/core/generation/handler/generate_music_execute.py", line 154, in _run_generate_music_service_with_progress
+    raise TimeoutError(
+
+TimeoutError: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+[API Server] Job a5b5a8bf-77d7-462f-b5be-978d324937f2 FAILED: Music generation failed: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+[API Server] Traceback:
+Traceback (most recent call last):
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 83, in run_one_job_runtime
+    result = await loop.run_in_executor(executor, _blocking_generate)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 78, in _blocking_generate
+    return build_blocking_result_fn(selected_handler, selected_model_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api_server.py", line 239, in _build_blocking_result
+    return run_blocking_generate(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_blocking_generation.py", line 173, in run_blocking_generate
+    result = run_generation_with_optional_sequential_cover_mode(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_generation_runtime.py", line 96, in run_generation_with_optional_sequential_cover_mode
+    raise RuntimeError(f"Music generation failed: {result.error or result.status_message}")
+RuntimeError: Music generation failed: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+
+INFO:     127.0.0.1:42214 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42228 - "POST /release_task HTTP/1.1" 200 OK
+2026-12-25 21:30:19.218 +00:00 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=False, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-25 21:30:19.219 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-25 21:30:19.219 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-25 21:30:19.219 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-25 21:30:19.263 +00:00 | INFO     | acestep.core.generation.handler.progress:_start_diffusion_progress_estimator:179 - [progress] No timing history — using fallback estimate (2.5s/step for batch_size=1).  This will self-calibrate after the first generation.
+2026-12-25 21:30:19.368 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-25 21:30:19.368 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-25 21:30:19.368 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-25 21:30:19.369 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Fill the audio semantic mask based on the given conditions:
+
+# Caption
+epic cinematic persian, deep daf and low drums, low strings, kamancheh, noble, slow build, underscore, instrumental
+
+# Metas
+- bpm: 80
+- timesignature: N/A
+- keyscale: N/A
+- duration: 60 seconds
+<|endoftext|>
+
+2026-12-25 21:30:19.369 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-25 21:30:19.369 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+en
+
+# Lyric
+[Instrumental]<|endoftext|>
+2026-12-25 21:30:19.369 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-25 21:30:19.393 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+[API Server] LLM unavailable, auto-disabling: use_cot_caption=True->False, use_cot_language=False->False
+INFO:     127.0.0.1:53446 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:30:31.315 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-25 21:30:31.316 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+INFO:     127.0.0.1:56000 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50964 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48044 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36232 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33258 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35530 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32920 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43646 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58130 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45952 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36592 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40358 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:32:30.379 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+INFO:     127.0.0.1:33964 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59222 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36192 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33092 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53448 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33520 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33168 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56342 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36514 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36226 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58670 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:34:33.881 +00:00 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+INFO:     127.0.0.1:37634 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49542 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46182 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50988 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36690 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35610 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60158 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59914 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43304 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49530 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33964 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60914 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47732 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33426 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49930 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40388 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43744 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45642 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36296 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49892 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44530 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57068 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42382 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57722 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38732 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58092 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44546 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36008 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41810 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37472 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54664 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49574 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33116 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-25 21:40:19.267 +00:00 | ERROR    | acestep.core.generation.handler.generate_music_execute:_run_generate_music_service_with_progress:148 - [generate_music] service_generate exceeded 600s timeout (batch=1, steps=8, duration=60.0s).  The CUDA operation may still be running in the background.
+2026-12-25 21:40:19.275 +00:00 | ERROR    | acestep.core.generation.handler.generate_music:generate_music:522 - [generate_music] Generation failed
+Traceback (most recent call last):
+
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+    │    └ <function Thread._bootstrap_inner at 0x7faaf68607c0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+    │    └ <function Thread.run at 0x7faaf68604a0>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {}
+    │    │        │    │        └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+    │    │        │    └ (<weakref at 0x7faab30c6a70; to 'ThreadPoolExecutor' at 0x7faab34fb260>, <_queue.SimpleQueue object at 0x7faab3e63560>, None,...
+    │    │        └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+    │    └ <function _worker at 0x7faad0e1b560>
+    └ <Thread(ThreadPoolExecutor-0_0, started 140371092293312)>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 93, in _worker
+    work_item.run()
+    │         └ <function _WorkItem.run at 0x7faad0e1b6a0>
+    └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd1088c0>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             │    │   │    │       │    └ {}
+             │    │   │    │       └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd1088c0>
+             │    │   │    └ ()
+             │    │   └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd1088c0>
+             │    └ <function run_one_job_runtime.<locals>._blocking_generate at 0x7fa9cd0f4f40>
+             └ <concurrent.futures.thread._WorkItem object at 0x7fa9cd1088c0>
+
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 78, in _blocking_generate
+    return build_blocking_result_fn(selected_handler, selected_model_name)
+           │                        │                 └ 'acestep-v15-turbo'
+           │                        └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+           └ <function create_app.<locals>.lifespan.<locals>._run_one_job.<locals>._build_blocking_result at 0x7fa9cd0f4b80>
+
+  File "/home/runner/ace/acestep/api_server.py", line 239, in _build_blocking_result
+    return run_blocking_generate(
+           └ <function run_blocking_generate at 0x7faad1c53d80>
+
+  File "/home/runner/ace/acestep/api/job_blocking_generation.py", line 173, in run_blocking_generate
+    result = run_generation_with_optional_sequential_cover_mode(
+             └ <function run_generation_with_optional_sequential_cover_mode at 0x7faab316e5c0>
+
+  File "/home/runner/ace/acestep/api/job_generation_runtime.py", line 87, in run_generation_with_optional_sequential_cover_mode
+    result = generate_music_fn(
+             └ <function generate_music at 0x7faab31519e0>
+
+  File "/home/runner/ace/acestep/inference.py", line 916, in generate_music
+    result = dit_handler.generate_music(**filtered_generate_kwargs)
+             │           │                └ {'captions': 'epic cinematic persian, deep daf and low drums, low strings, kamancheh, noble, slow build, underscore, instrume...
+             │           └ <function GenerateMusicMixin.generate_music at 0x7faacf9b0180>
+             └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+
+> File "/home/runner/ace/acestep/core/generation/handler/generate_music.py", line 424, in generate_music
+    service_run = self._run_generate_music_service_with_progress(
+                  │    └ <function GenerateMusicExecuteMixin._run_generate_music_service_with_progress at 0x7faacf9b04a0>
+                  └ <acestep.handler.AceStepHandler object at 0x7faab2ecd880>
+
+  File "/home/runner/ace/acestep/core/generation/handler/generate_music_execute.py", line 154, in _run_generate_music_service_with_progress
+    raise TimeoutError(
+
+TimeoutError: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+[API Server] Job 2f8b4b44-e929-4b2a-b31f-770a620216ff FAILED: Music generation failed: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+[API Server] Traceback:
+Traceback (most recent call last):
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 83, in run_one_job_runtime
+    result = await loop.run_in_executor(executor, _blocking_generate)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_execution_runtime.py", line 78, in _blocking_generate
+    return build_blocking_result_fn(selected_handler, selected_model_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api_server.py", line 239, in _build_blocking_result
+    return run_blocking_generate(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_blocking_generation.py", line 173, in run_blocking_generate
+    result = run_generation_with_optional_sequential_cover_mode(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/ace/acestep/api/job_generation_runtime.py", line 96, in run_generation_with_optional_sequential_cover_mode
+    raise RuntimeError(f"Music generation failed: {result.error or result.status_message}")
+RuntimeError: Music generation failed: Music generation timed out after 600 seconds.  This usually means the GPU ran out of VRAM or the diffusion loop stalled.  Try reducing batch size, duration, or inference steps.
+
+INFO:     127.0.0.1:53772 - "POST /query_result HTTP/1.1" 200 OK
