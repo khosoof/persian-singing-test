@@ -1,0 +1,14 @@
+song_female submit 200 {"data":{"task_id":"3abb5aae-9b90-42fd-a7bd-465b7dedc613","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798232100793,"extra":null}
+song_female took 213 s; audio 30.0 s; rms 0.1135 ; heard: موسیقی
+song_female_repaint submit 200 {"data":{"task_id":"cf8a835a-7c49-4533-a30d-a15571af9295","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798232326439,"extra":null}
+song_female_repaint took 215 s; audio 30.0 s; rms 0.106 ; heard: موسیقی
+bed_ney submit 200 {"data":{"task_id":"2216dc9f-5204-4ee2-ac80-4b69c6ecfc83","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798232551149,"extra":null}
+bed_ney took 251 s; audio 60.0 s; rms 0.1659 ; heard: موسیقی
+song_trad_male submit 200 {"data":{"task_id":"94381b0c-15d7-4c39-91d8-b61153175dea","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798232812720,"extra":null}
+song_trad_male took 120 s; audio 30.0 s; rms 0.14 ; heard: بیا تا گل برافشانی فلک را زکف بشکافیم مترحین و دراندازیم
+bed_piano submit 200 {"data":{"task_id":"7e889bd9-6945-4395-a5ba-dc4d939d3565","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798232944913,"extra":null}
+bed_piano took 241 s; audio 60.0 s; rms 0.121 ; heard: موسیقی
+bed_santur submit 200 {"data":{"task_id":"6ba4e90d-f6f5-47fc-897d-17fe6d3099b3","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233195196,"extra":null}
+bed_santur took 241 s; audio 60.0 s; rms 0.1248 ; heard: موسیقی
+bed_epic submit 200 {"data":{"task_id":"fd9dfa13-70dd-4c1b-b20a-32d0cdbd9022","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233446276,"extra":null}
+bed_epic took 231 s; audio 60.0 s; rms 0.1735 ; heard: موسیقی
