@@ -4,9 +4,9 @@ permissions: { contents: write }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    strategy: { fail-fast: false, matrix: { dtype: [bfloat16, float32] } }
+    strategy: { fail-fast: false, matrix: { set: [plain, marked, latin] } }
     timeout-minutes: 340
-    env: { RESULTS: "results-${{ matrix.dtype }}", ACESTEP_GENERATION_TIMEOUT: "9000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "false", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: acestep-v15-turbo }
+    env: { RESULTS: "results-${{ matrix.set }}", JOBSET: "${{ matrix.set }}", ACESTEP_GENERATION_TIMEOUT: "9000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "false", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: acestep-v15-turbo }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,7 +34,7 @@ jobs:
       - name: run
         run: |
           # half precision on CPU: the default float32 does not fit in a free runner
-          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.${{ matrix.dtype }}/' $HOME/ace/acestep/core/generation/handler/init_service_orchestrator.py
+          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.float32/' $HOME/ace/acestep/core/generation/handler/init_service_orchestrator.py
           git -C $HOME/ace diff --stat
           export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
           (while sleep 120; do bash publish.sh running; done) &

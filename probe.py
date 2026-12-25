@@ -57,20 +57,41 @@ def run(name, body, src=None):
     return p
 
 
-V = "[Verse]\nبیا تا گُل بَراَفشانیم و مِی دَر ساغَر اَندازیم\nفَلَک را سَقف بِشکافیم و طَرحی نُو دَراَندازیم"
-JOBS = [
-    ("song_female", dict(task_type="text2music", vocal_language="fa", bpm=84, audio_duration=30, lyrics=V, prompt="modern persian pop ballad, romantic, piano, strings, warm female vocal, clear persian pronunciation")),
-    ("bed_ney", dict(task_type="text2music", audio_duration=60, bpm=60, lyrics="[Instrumental]", prompt="solo ney flute over soft warm string pad, traditional persian classical, slow, meditative, sparse, cinematic underscore, no drums, instrumental")),
-    ("song_trad_male", dict(task_type="text2music", vocal_language="fa", bpm=72, audio_duration=30, lyrics=V, prompt="traditional persian classical music, setar, ney, tombak, male vocal avaz with tahrir, clear persian pronunciation")),
-    ("bed_piano", dict(task_type="text2music", audio_duration=60, bpm=62, lyrics="[Instrumental]", prompt="soft felt piano and warm cello, slow, sad, intimate, sparse, cinematic underscore for poetry reading, no drums, instrumental")),
-    ("bed_santur", dict(task_type="text2music", audio_duration=60, bpm=66, lyrics="[Instrumental]", prompt="gentle santur and setar with soft string pad, persian, slow, delicate, romantic, spacious, underscore, no drums, instrumental")),
-    ("bed_epic", dict(task_type="text2music", audio_duration=60, bpm=80, lyrics="[Instrumental]", prompt="epic cinematic persian, deep daf and low drums, low strings, kamancheh, noble, slow build, underscore, instrumental")),
-]
+PLAIN = """[Verse]
+بیا تا گل برافشانیم و می در ساغر اندازیم
+فلک را سقف بشکافیم و طرحی نو دراندازیم
+
+[Chorus]
+اگر غم لشکر انگیزد که خون عاشقان ریزد
+من و ساقی به هم سازیم و بنیادش براندازیم"""
+MARKED = """[Verse]
+بیا تا گُل بَراَفشانیم و مِی دَر ساغَر اَندازیم
+فَلَک را سَقف بِشکافیم و طَرحی نُو دَراَندازیم
+
+[Chorus]
+اَگَر غَم لَشکَر اَنگیزَد کِه خونِ عاشِقان ریزَد
+مَن و ساقی بِه هَم سازیم و بُنیادَش بَراَندازیم"""
+LATIN = """[Verse]
+biyâ tâ gol bar afshânim o mey dar sâghar andâzim
+falak râ saghf beshkâfim o tarhi now dar andâzim
+
+[Chorus]
+agar gham lashkar angizad ke khune âsheghân rizad
+man o sâghi be ham sâzim o bonyâdash bar andâzim"""
+POP = "modern persian pop ballad, romantic, piano, strings, warm female vocal, vocal up front, clear pronunciation"
+TRAD = "traditional persian music, setar, ney, tombak, expressive male vocal, vocal up front, clear pronunciation"
+base = dict(task_type="text2music", vocal_language="fa", audio_duration=60)
+SETS = {
+    "plain": [("song_plain_female", dict(base, bpm=84, lyrics=PLAIN, prompt=POP, seed=11, use_random_seed=False)), ("song_plain_male", dict(base, bpm=76, lyrics=PLAIN, prompt=TRAD, seed=11, use_random_seed=False))],
+    "marked": [("song_marked_female", dict(base, bpm=84, lyrics=MARKED, prompt=POP, seed=11, use_random_seed=False)), ("song_marked_male", dict(base, bpm=76, lyrics=MARKED, prompt=TRAD, seed=11, use_random_seed=False))],
+    "latin": [("song_latin_female", dict(base, bpm=84, lyrics=LATIN, prompt=POP, seed=11, use_random_seed=False)), ("song_latin_male", dict(base, bpm=76, lyrics=LATIN, prompt=TRAD, seed=11, use_random_seed=False))],
+}
+JOBS = SETS[os.environ["JOBSET"]]
 ok = 0
 for i, (n, b) in enumerate(JOBS):
     try:
         p = run(n, b); ok += 1
-        if n == "song_female":
+        if False:
             publish("running")
             r = run(n + "_repaint", dict(b, task_type="repaint", repainting_start=14, repainting_end=22, chunk_mask_mode="explicit"), p)
     except Exception as e:
