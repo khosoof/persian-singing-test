@@ -1,0 +1,4 @@
+song_latin_female submit 200 {"data":{"task_id":"b6e2875e-0ea8-408f-9187-d651e174fe99","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233106792,"extra":null}
+song_latin_female took 473 s; audio 60.0 s; rms 0.1552 ; heard: بی اتا قر بار او شانیم او می دار سا گران بازن
+song_latin_male submit 200 {"data":{"task_id":"cbe5208d-c1b4-4675-9514-e66b11f43666","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233595272,"extra":null}
+song_latin_male took 281 s; audio 60.0 s; rms 0.163 ; heard: بیر آتھا گول بر آفشانیم ممیدر شاہران داشیم
