@@ -47,7 +47,7 @@ def run(name, body, src=None):
             time.sleep(10)
             row = (c.post("/query_result", json={"task_id_list": [tid]}).json().get("data") or [{}])[0]
             if row.get("status") in (1, 2): break
-            if time.time() - t > 5400: raise RuntimeError("timeout")
+            if time.time() - t > 9500: raise RuntimeError("timeout")
         if row["status"] == 2: raise RuntimeError("engine failed: " + str(row)[:600])
         res = row["result"]; res = json.loads(res) if isinstance(res, str) else res
         b = c.get(res[0]["file"]).content

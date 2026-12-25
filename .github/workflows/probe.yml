@@ -4,15 +4,16 @@ permissions: { contents: write }
 jobs:
   probe:
     runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { dtype: [bfloat16, float32] } }
     timeout-minutes: 340
-    env: { TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "false", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: acestep-v15-turbo }
+    env: { RESULTS: "results-${{ matrix.dtype }}", ACESTEP_GENERATION_TIMEOUT: "9000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "false", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: acestep-v15-turbo }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: prepare
         run: |
-          mkdir -p /tmp/out; { nproc; free -m; df -h /; } | tee /tmp/out/machine.txt
+          mkdir -p /tmp/out; { lscpu | grep -E "Model name|Flags" | grep -oE "Model name.*|avx512_bf16|avx512f|amx_bf16"; nproc; free -m; df -h /; } | tee /tmp/out/machine.txt
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           sudo fallocate -l 16G /swap2; sudo chmod 600 /swap2; sudo mkswap /swap2; sudo swapon /swap2
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libsndfile1
@@ -33,12 +34,12 @@ jobs:
       - name: run
         run: |
           # half precision on CPU: the default float32 does not fit in a free runner
-          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.bfloat16/' $HOME/ace/acestep/core/generation/handler/init_service_orchestrator.py
+          sed -i 's/self.dtype = torch.bfloat16 if resolved_device == "xpu" else torch.float32/self.dtype = torch.${{ matrix.dtype }}/' $HOME/ace/acestep/core/generation/handler/init_service_orchestrator.py
           git -C $HOME/ace diff --stat
-          export OMP_NUM_THREADS=3 MKL_NUM_THREADS=3
+          export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
           (while sleep 120; do bash publish.sh running; done) &
           PY=$(which python); cd $HOME/ace
-          sudo -E systemd-run --scope -p MemoryMax=12G -p MemorySwapMax=14G --uid=$(id -u) env PATH="$PATH" HOME="$HOME" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" PYTHONPATH=. nice -n 10 $PY -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &
+          sudo -E systemd-run --scope -p MemoryMax=13500M -p MemorySwapMax=14G --uid=$(id -u) env PATH="$PATH" HOME="$HOME" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" PYTHONPATH=. nice -n 10 $PY -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &
           cd $GITHUB_WORKSPACE
           for i in $(seq 1 120); do curl -sf http://127.0.0.1:8001/health > /dev/null && break; pgrep -f acestep.api_server >/dev/null || [ $i -lt 6 ] || { echo "server died"; exit 1; }; sleep 10; done
           timeout 18000 python probe.py
