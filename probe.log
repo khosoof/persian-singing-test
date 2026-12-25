@@ -1,0 +1,4 @@
+song_marked_female submit 200 {"data":{"task_id":"4b112ea0-a7ea-4bba-b574-5469653b879a","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233018392,"extra":null}
+song_marked_female took 374 s; audio 60.0 s; rms 0.1532 ; heard: موسیقی
+song_marked_male submit 200 {"data":{"task_id":"46ada71a-fb46-4a41-aaac-7c99228f0411","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798233403251,"extra":null}
+song_marked_male took 292 s; audio 60.0 s; rms 0.1185 ; heard: بیا تو گل براف شانی ما می در ساگار اندازیم
