@@ -1,0 +1,244 @@
+_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56250 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35488 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58038 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43934 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60798 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47472 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59638 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35646 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53970 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60000 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39314 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46240 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43136 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58922 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40082 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40558 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41404 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36012 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48060 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45260 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33956 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56182 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39022 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55614 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51838 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35504 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52192 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60348 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41392 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50360 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46406 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 21:03:48.277 +00:00 | DEBUG    | acestep.llm_inference:parse_lm_output:2813 - Debug output text: <|audio_code_24015|><|audio_code_12703|><|audio_code_59909|><|audio_code_39213|><|audio_code_8053|><|audio_code_28547|><|audio_code_25474|><|audio_code_39900|><|audio_code_54780|><|audio_code_27594|><|audio_code_26509|><|audio_code_53717|><|audio_code_29123|><|audio_code_37370|><|audio_code_27102|><|audio_code_22982|><|audio_code_39478|><|audio_code_62840|><|audio_code_1783|><|audio_code_37473|><|audio_code_23847|><|audio_code_11811|><|audio_code_55663|><|audio_code_8249|><|audio_code_7927|><|audio_code_31233|><|audio_code_20661|><|audio_code_54411|><|audio_code_61627|><|audio_code_43173|><|audio_code_21002|><|audio_code_35478|><|audio_code_44097|><|audio_code_13967|><|audio_code_34857|><|audio_code_10184|><|audio_code_43527|><|audio_code_21433|><|audio_code_44631|><|audio_code_42433|><|audio_code_34903|><|audio_code_55042|><|audio_code_8471|><|audio_code_62767|><|audio_code_37152|><|audio_code_12944|><|audio_code_14467|><|audio_code_33592|><|audio_code_16951|><|audio_code_51928|><|audio_code_28734|><|audio_code_2183|><|audio_code_17528|><|audio_code_32833|><|audio_code_58735|><|audio_code_17025|><|audio_code_10030|><|audio_code_3739|><|audio_code_38586|><|audio_code_53604|><|audio_code_41273|><|audio_code_37654|><|audio_code_23696|><|audio_code_24495|><|audio_code_11497|><|audio_code_50543|><|audio_code_63537|><|audio_code_29023|><|audio_code_22656|><|audio_code_8584|><|audio_code_58070|><|audio_code_26107|><|audio_code_3423|><|audio_code_26539|><|audio_code_62374|><|audio_code_28812|><|audio_code_5076|><|audio_code_10565|><|audio_code_21368|><|audio_code_48480|><|audio_code_47422|><|audio_code_51176|><|audio_code_30774|><|audio_code_20408|><|audio_code_13014|><|audio_code_45015|><|audio_code_10946|><|audio_code_30214|><|audio_code_40119|><|audio_code_62927|><|audio_code_19968|><|audio_code_51979|><|audio_code_11448|><|audio_code_26224|><|audio_code_34927|><|audio_code_49618|><|audio_code_7264|><|audio_code_59630|><|audio_code_5352|><|audio_code_22013|><|audio_code_34526|><|audio_code_52158|><|audio_code_427|><|audio_code_21450|><|audio_code_1269|><|audio_code_59542|><|audio_code_15316|><|audio_code_51417|><|audio_code_55261|><|audio_code_20856|><|audio_code_55760|><|audio_code_35517|><|audio_code_16191|><|audio_code_22576|><|audio_code_63181|><|audio_code_45540|><|audio_code_8248|><|audio_code_27719|><|audio_code_38589|><|audio_code_39372|><|audio_code_53234|><|audio_code_2519|><|audio_code_33735|><|audio_code_18903|><|audio_code_10022|><|audio_code_51181|><|audio_code_9912|><|audio_code_20237|><|audio_code_31344|><|audio_code_49089|><|audio_code_60624|><|audio_code_51456|><|audio_code_28952|><|audio_code_5127|><|audio_code_34479|><|audio_code_52663|><|audio_code_20436|><|audio_code_38843|><|audio_code_15239|><|audio_code_37503|><|audio_code_45548|><|audio_code_28045|><|audio_code_12407|><|audio_code_50768|><|audio_code_15237|><|audio_code_36448|><|audio_code_4768|><|audio_code_55640|><|audio_code_28872|><|audio_code_13104|><|audio_code_2630|><|audio_code_9423|><|audio_code_26134|><|audio_code_6124|><|audio_code_10701|><|audio_code_22003|><|audio_code_31229|><|audio_code_13765|><|audio_code_15984|><|audio_code_28215|><|audio_code_59007|><|audio_code_10439|><|audio_code_40535|><|audio_code_30863|><|audio_code_52439|><|audio_code_11206|><|audio_code_31280|><|audio_code_50799|><|audio_code_12667|><|audio_code_14543|><|audio_code_38543|><|audio_code_43199|><|audio_code_61903|><|audio_code_49266|><|audio_code_10695|><|audio_code_45056|><|audio_code_32319|><|audio_code_13845|><|audio_code_33262|><|audio_code_26785|><|audio_code_55959|><|audio_code_10471|><|audio_code_48183|><|audio_code_10774|><|audio_code_17414|><|audio_code_51209|><|audio_code_57895|><|audio_code_59964|><|audio_code_41011|><|audio_code_60910|><|audio_code_34180|><|audio_code_47157|><|audio_code_6100|><|audio_code_25776|><|audio_code_1394|><|audio_code_13792|><|audio_code_4489|><|audio_code_25455|><|audio_code_25456|><|audio_code_37432|><|audio_code_24792|><|audio_code_12660|><|audio_code_12462|><|audio_code_28694|><|audio_code_63836|><|audio_code_7123|><|audio_code_5953|><|audio_code_30494|><|audio_code_28695|><|audio_code_16430|><|audio_code_44728|><|audio_code_16659|><|audio_code_34576|><|audio_code_53168|><|audio_code_7988|><|audio_code_60560|><|audio_code_6656|><|audio_code_35472|><|audio_code_4549|><|audio_code_38401|><|audio_code_10846|><|audio_code_62947|><|audio_code_484|><|audio_code_24040|><|audio_code_4999|><|audio_code_12766|><|audio_code_24967|><|audio_code_70|><|audio_code_38349|><|audio_code_35960|><|audio_code_29675|><|audio_code_37836|><|audio_code_1014|><|audio_code_12439|><|audio_code_16190|><|audio_code_29638|><|audio_code_559|><|audio_code_62048|><|audio_code_61368|><|audio_code_62436|><|audio_code_14802|><|audio_code_25549|><|audio_code_44863|><|audio_code_25719|><|audio_code_23774|><|audio_code_7627|><|audio_code_52800|><|audio_code_24272|><|audio_code_28864|><|audio_code_11585|><|audio_code_32768|><|audio_code_33400|><|audio_code_8179|><|audio_code_31844|><|audio_code_27790|><|audio_code_21489|><|audio_code_4572|><|audio_code_13755|><|audio_code_7573|><|audio_code_47137|><|audio_code_8943|><|audio_code_63522|><|audio_code_5879|><|audio_code_2617|><|audio_code_18671|><|audio_code_28673|><|audio_code_20717|><|audio_code_57395|><|audio_code_61691|><|audio_code_57949|><|audio_code_21122|><|audio_code_20111|><|audio_code_46658|><|audio_code_30399|><|audio_code_34857|><|audio_code_12672|><|audio_code_5190|><|audio_code_30464|><|audio_code_18510|><|audio_code_12176|><|audio_code_24671|><|audio_code_4290|><|audio_code_14543|><|audio_code_54469|><|audio_code_30416|><|audio_code_768|><|audio_code_2115|><|audio_code_28928|><|audio_code_36933|><|audio_code_42280|><|audio_code_26166|><|audio_code_25367|><|audio_code_2128|><|audio_code_20154|><|audio_code_6439|><|audio_code_18632|><|audio_code_21356|><|audio_code_57498|><|audio_code_12987|><|audio_code_52517|><|audio_code_3465|><|audio_code_17687|><|audio_code_31249|><|audio_code_14719|><|audio_code_48042|><|audio_code_40767|><|audio_code_2098|><|audio_code_16743|><|audio_code_17658|><|audio_code_33721|><|audio_code_63838|><|audio_code_2307|><|audio_code_854|><|audio_code_55172|><|audio_code_9143|><|audio_code_52461|><|audio_code_12684|><|audio_code_40766|><|audio_code_11705|><|audio_code_34072|><|audio_code_42294|><|audio_code_38384|><|audio_code_20087|><|audio_code_21880|><|audio_code_26389|><|audio_code_31710|><|audio_code_20682|><|audio_code_11155|><|audio_code_2301|><|audio_code_12342|><|audio_code_14863|><|audio_code_23615|><|audio_code_14863|><|audio_code_59415|><|audio_code_58391|><|audio_code_46631|><|audio_code_27655|><|audio_code_50855|><|audio_code_46639|><|audio_code_26183|><|audio_code_9791|><|audio_code_62527|><|audio_code_17951|><|audio_code_2183|><|audio_code_26541|><|audio_code_5892|><|audio_code_14533|><|audio_code_27328|><|audio_code_10689|><|audio_code_21954|><|audio_code_28864|><|audio_code_35642|><|audio_code_13316|><|audio_code_54251|><|audio_code_4822|><|audio_code_31524|><|audio_code_31032|><|audio_code_3022|><|audio_code_12641|><|audio_code_60768|><|audio_code_42661|><|audio_code_38294|><|audio_code_23945|><|audio_code_23743|><|audio_code_12075|><|audio_code_16832|><|audio_code_34165|><|audio_code_17616|><|audio_code_17728|><|audio_code_31293|><|audio_code_48024|><|audio_code_53658|><|audio_code_16157|><|audio_code_5503|><|audio_code_62957|><|audio_code_31240|><|audio_code_33030|><|audio_code_53628|><|audio_code_16892|><|audio_code_34272|><|audio_code_19927|><|audio_code_50118|><|audio_code_51824|><|audio_code_17905|><|audio_code_20148|><|audio_code_43749|><|audio_code_31110|><|audio_code_3547|><|audio_code_444|><|audio_code_51191|><|audio_code_32941|><|audio_code_12609|><|audio_code_26768|><|audio_code_5831|><|audio_code_25422|><|audio_code_27639|><|audio_code_38336|><|audio_code_17319|><|audio_code_1479|><|audio_code_22082|><|audio_code_47568|><|audio_code_61177|><|audio_code_8039|><|audio_code_31047|><|audio_code_50172|><|audio_code_26240|><|audio_code_25335|><|audio_code_36229|><|audio_code_24519|><|audio_code_36916|><|audio_code_39791|><|audio_code_37191|><|audio_code_19518|><|audio_code_33814|><|audio_code_38015|><|audio_code_15895|><|audio_code_25633|><|audio_code_30392|><|audio_code_27392|><|audio_code_57528|><|audio_code_26248|><|audio_code_16329|><|audio_code_45111|><|audio_code_2551|><|audio_code_54988|><|audio_code_2804|><|audio_code_3112|><|audio_code_36989|><|audio_code_25594|><|audio_code_62402|><|audio_code_23565|><|audio_code_40261|><|audio_code_52187|><|audio_code_20544|><|audio_code_49080|><|audio_code_29512|><|audio_code_7464|><|audio_code_34118|><|audio_code_440|><|audio_code_25272|><|audio_code_32592|><|audio_code_29932|><|audio_code_251|><|audio_code_38926|><|audio_code_28059|><|audio_code_58836|><|audio_code_10739|><|audio_code_13013|><|audio_code_51655|><|audio_code_52568|><|audio_code_29334|><|audio_code_7915|><|audio_code_11991|><|audio_code_2539|><|audio_code_59339|><|audio_code_4587|><|audio_code_35325|><|audio_code_10694|><|audio_code_28274|><|audio_code_12923|><|audio_code_43743|><|audio_code_29895|><|audio_code_25823|><|audio_code_5287|><|audio_code_52823|><|audio_code_3039|><|audio_code_30489|><|audio_code_35389|><|audio_code_7851|><|audio_code_49303|><|audio_code_37951|><|audio_code_135|><|audio_code_62460|><|audio_code_58388|><|audio_code_20088|><|audio_code_33464|><|audio_code_57870|><|audio_code_48150|><|audio_code_63461|><|audio_code_26084|><|audio_code_13283|><|audio_code_25574|><|audio_code_26133|><|audio_code_18861|><|audio_code_11040|><|audio_code_26949|><|audio_code_37368|><|audio_code_1497|><|audio_code_5107|><|audio_code_13040|><|audio_code_35392|><|audio_code_58944|><|audio_code_5378|><|audio_code_28724|><|audio_code_10286|><|audio_code_31381|><|audio_code_20443|><|audio_code_26427|><|audio_code_8644|><|audio_code_10366|><|audio_code_51239|><|audio_code_24324|><|audio_code_12668|><|audio_code_17688|><|audio_code_21936|><|audio_code_7656|><|audio_code_26384|><|audio_code_13448|><|audio_code_5680|><|audio_code_59257|><|audio_code_58510|><|audio_code_7966|><|audio_code_21315|><|audio_code_15828|><|audio_code_63948|><|audio_code_27635|><|audio_code_37311|><|audio_code_35471|><|audio_code_16838|><|audio_code_23223|><|audio_code_37992|><|audio_code_22904|><|audio_code_3556|><|audio_code_23531|><|audio_code_1316|><|audio_code_12903|><|audio_code_12767|><|audio_code_3247|><|audio_code_60484|><|audio_code_52752|><|audio_code_30651|><|audio_code_38339|><|audio_code_13305|><|audio_code_17839|><|audio_code_7023|><|audio_code_62294|><|audio_code_49420|><|audio_code_2112|><|audio_code_21512|><|audio_code_11088|><|audio_code_48104|><|audio_code_21266|><|audio_code_18984|><|audio_code_15496|><|audio_code_48598|><|audio_code_35705|><|audio_code_27325|><|audio_code_15700|><|audio_code_14836|><|audio_code_4410|><|audio_code_16442|><|audio_code_10037|><|audio_code_54795|><|audio_code_13562|><|audio_code_63005|><|audio_code_33344|><|audio_code_2215|><|audio_code_47216|><|audio_code_15223|><|audio_code_47657|><|audio_code_9071|><|audio_code_4657|><|audio_code_44839|><|audio_code_14858|><|audio_code_16159|><|audio_code_13826|><|audio_code_25786|><|audio_code_26911|><|audio_code_4741|><|audio_code_12583|><|audio_code_41046|><|audio_code_7989|><|audio_code_63495|><|audio_code_20850|><|audio_code_9791|><|audio_code_6448|><|audio_code_22824|><|audio_code_41566|><|audio_code_22904|><|audio_code_14503|><|audio_code_21248|><|audio_code_48420|><|audio_code_16191|><|audio_code_1079|><|audio_code_53476|><|audio_code_46208|><|audio_code_2407|><|audio_code_21818|><|audio_code_15175|><|audio_code_49704|><|audio_code_50095|><|audio_code_40633|><|audio_code_47407|><|audio_code_14849|><|audio_code_21279|><|audio_code_47241|><|audio_code_21364|><|audio_code_5779|><|audio_code_187|><|audio_code_56093|><|audio_code_30466|><|audio_code_12686|><|audio_code_63503|><|audio_code_20922|><|audio_code_61309|><|audio_code_13160|><|audio_code_2687|><|audio_code_15785|><|audio_code_28310|><|audio_code_11592|><|audio_code_47048|><|audio_code_40803|><|audio_code_840|><|audio_code_24042|><|audio_code_40138|><|audio_code_8512|><|audio_code_17671|><|audio_code_39093|><|audio_code_10024|><|audio_code_47657|><|audio_code_24423|><|audio_code_53297|><|audio_code_57639|><|audio_code_14849|><|audio_code_21279|><|audio_code_1026|><|audio_code_21301|><|audio_code_57363|><|audio_code_123|><|audio_code_58397|><|audio_code_17984|><|audio_code_7375|><|audio_code_46648|><|audio_code_53511|><|audio_code_8755|><|audio_code_9160|><|audio_code_15122|><|audio_code_48936|><|audio_code_4849|><|audio_code_45298|><|audio_code_2730|><|audio_code_6409|><|audio_code_27880|><|audio_code_4922|><|audio_code_62891|><|audio_code_40436|><|audio_code_15174|><|audio_code_35919|><|audio_code_23958|><|audio_code_50631|><|im_end|>
+2026-12-26 21:03:48.301 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1650 - Phase 2 completed in 1095.21s. Generated 650 audio codes
+2026-12-26 21:03:48.309 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-26 21:03:48.312 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-26 21:03:48.314 +00:00 | INFO     | acestep.core.generation.handler.generate_music_request:_prepare_reference_and_source_audio:204 - [generate_music] cover task: no src_audio but audio codes provided, proceeding with codes
+2026-12-26 21:03:48.351 +00:00 | INFO     | acestep.core.generation.handler.conditioning_target:_prepare_target_latents_and_wavs:78 - [generate_music] Decoding audio codes for item 0...
+2026-12-26 21:03:50.997 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_precomputed_lm_hints:31 - [generate_music] Decoding audio codes for LM hints for item 0...
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+# Caption
+A joyful, irresistibly danceable modern Persian pop song in a rolling 6/8 shesh-o-hasht groove. It opens with a sparkling santur riff over handclaps before tombak, daf and a bouncing bassline kick in with punchy modern drums. A bright, playful female vocal sings an instantly memorable melody with quick ornamental turns, and the chorus explodes with group backing vocals, violins answering every line and syncopated accordion stabs. A lively instrumental break trades phrases between violin and santur over a percussion breakdown, then the final chorus lifts even higher. Festive, colorful, polished radio production.
+
+# Metas
+- bpm: 108
+- timesignature: 6
+- keyscale: D minor
+- duration: 130 seconds
+<|endoftext|>
+
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+fa
+
+# Lyric
+[Intro - santur riff over handclaps]
+
+[Verse 1]
+باز بَهار اَز راه رِسید
+کوچِه پُر اَز عَطرِ یاس
+چِشمِ تُو خَندید و دِلَم
+رَفت بِه مِهمانیِ ماه
+
+[Pre-Chorus - building energy]
+دَستِ مَرا مُحکَم بِگیر
+شَب شَبِ رَقص و صِداست
+
+[Chorus - catchy - group backing vocals]
+بِخَند بِخَند اِی ماهِ مَن
+دُنیا بِه کامِ ما شُدِه
+بِزَن بِزَن سازِ دِلَم
+غوغا بِه پا غوغا شُدِه
+
+[Instrumental Break - violin and santur call and response]
+
+[Verse 2]
+پَنجِرِه‌ها باز و رَها
+باد بِه مویَت می‌وَزَد
+خَستِگی و غُصِه‌ها
+اَز دِلِ ما پَر می‌زَنَد
+
+[Final Chorus - catchy - group backing vocals]
+بِخَند بِخَند اِی ماهِ مَن
+دُنیا بِه کامِ ما شُدِه
+بِزَن بِزَن سازِ دِلَم
+غوغا بِه پا غوغا شُدِه
+
+[Outro - santur riff over handclaps]<|endoftext|>
+2026-12-26 21:03:52.438 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-26 21:03:52.519 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+INFO:     127.0.0.1:34576 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 21:03:57.153 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-26 21:03:57.164 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+INFO:     127.0.0.1:55742 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54258 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 21:04:18.289 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+Using precomputed LM hints
+Using precomputed LM hints
+  0%|          | 0/40 [00:00<?, ?it/s]INFO:     127.0.0.1:46184 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35040 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37176 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57234 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38928 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55100 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37240 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57392 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57776 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45600 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44030 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35930 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44692 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58948 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49670 - "POST /query_result HTTP/1.1" 200 OK
+  2%|2         | 1/40 [02:37<1:42:37, 157.88s/it]INFO:     127.0.0.1:39108 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54972 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46598 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40236 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36908 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53864 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56458 - "POST /query_result HTTP/1.1" 200 OK
+  5%|5         | 2/40 [03:59<1:11:42, 113.22s/it]INFO:     127.0.0.1:55156 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45884 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41282 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44966 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47084 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37740 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44344 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47276 - "POST /query_result HTTP/1.1" 200 OK
+  8%|7         | 3/40 [05:18<1:00:03, 97.38s/it] INFO:     127.0.0.1:50154 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40274 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59224 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60142 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48158 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48446 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50622 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50312 - "POST /query_result HTTP/1.1" 200 OK
+ 10%|#         | 4/40 [06:37<54:06, 90.19s/it]  INFO:     127.0.0.1:41608 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44328 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39504 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48074 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55266 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55184 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60072 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59220 - "POST /query_result HTTP/1.1" 200 OK
+ 12%|#2        | 5/40 [07:56<50:18, 86.24s/it]INFO:     127.0.0.1:51482 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33416 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44814 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33838 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43664 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48210 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39290 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34414 - "POST /query_result HTTP/1.1" 200 OK
+ 15%|#5        | 6/40 [09:16<47:35, 83.99s/it]INFO:     127.0.0.1:49752 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48580 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42098 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42186 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44506 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41754 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43388 - "POST /query_result HTTP/1.1" 200 OK
+ 18%|#7        | 7/40 [10:35<45:20, 82.43s/it]INFO:     127.0.0.1:37284 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53328 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56568 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46662 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49294 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41746 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36014 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50824 - "POST /query_result HTTP/1.1" 200 OK
+ 20%|##        | 8/40 [11:56<43:41, 81.94s/it]INFO:     127.0.0.1:48654 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34306 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51888 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39972 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39110 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52722 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48600 - "POST /query_result HTTP/1.1" 200 OK
+ 22%|##2       | 9/40 [13:15<41:51, 81.02s/it]INFO:     127.0.0.1:41058 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55728 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54192 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50128 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56172 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37040 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45736 - "POST /query_result HTTP/1.1" 200 OK
+ 25%|##5       | 10/40 [14:33<40:05, 80.17s/it]INFO:     127.0.0.1:45356 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53026 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40848 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35670 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45332 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58372 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34262 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34438 - "POST /query_result HTTP/1.1" 200 OK
+ 28%|##7       | 11/40 [15:51<38:27, 79.56s/it]INFO:     127.0.0.1:36372 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36548 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45676 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35370 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42368 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48556 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51628 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46914 - "POST /query_result HTTP/1.1" 200 OK
+ 30%|###       | 12/40 [17:10<36:59, 79.28s/it]INFO:     127.0.0.1:46760 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46078 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34120 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42706 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55450 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45662 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53492 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48954 - "POST /query_result HTTP/1.1" 200 OK
+ 32%|###2      | 13/40 [18:28<35:32, 78.99s/it]INFO:     127.0.0.1:42506 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48084 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44756 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46286 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55298 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55194 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43566 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43480 - "POST /query_result HTTP/1.1" 200 OK
+ 35%|###5      | 14/40 [19:49<34:23, 79.36s/it]INFO:     127.0.0.1:33260 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33834 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42834 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49272 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58396 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48172 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42398 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41460 - "POST /query_result HTTP/1.1" 200 OK
+ 38%|###7      | 15/40 [21:08<33:02, 79.30s/it]INFO:     127.0.0.1:55890 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50020 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59176 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56462 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49248 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40620 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32944 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "POST /query_result HTTP/1.1" 200 OK
+ 40%|####      | 16/40 [22:27<31:42, 79.27s/it]INFO:     127.0.0.1:58416 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58660 - "POST /query_result HTTP/1.1" 200 OK

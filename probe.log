@@ -1,0 +1,4 @@
+dance_lm_s1 submit 200 {"data":{"task_id":"ad2830e6-2259-4087-8fdb-67c1dd8a0ac3","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313210758,"extra":null}
+dance_lm_s1 ERROR RuntimeError('engine failed: {\'task_id\': \'ad2830e6-2259-4087-8fdb-67c1dd8a0ac3\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798313210, "env": "development", "progress": 0.78973, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+dance_lm_s2 submit 200 {"data":{"task_id":"ee237525-52a7-4f94-b5b0-13480309bea3","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316818972,"extra":null}
+dance_lm_s2 ERROR RuntimeError('engine failed: {\'task_id\': \'ee237525-52a7-4f94-b5b0-13480309bea3\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798316818, "env": "development", "progress": 0.6382809116047979, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
