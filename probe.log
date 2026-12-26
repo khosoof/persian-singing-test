@@ -1,0 +1,4 @@
+sft_plain_s1 submit 200 {"data":{"task_id":"576c322c-9c2f-4aec-be54-05d91cd0ffe6","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292799928,"extra":null}
+sft_plain_s1 took 442 s; audio 50.0 s; rms 0.1176 ; heard: باز هم بیتونه شستم با دلی خسته و بیدار
+sft_plain_s2 submit 200 {"data":{"task_id":"189ccb96-7dcc-42a4-bfee-59fa7950da90","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293259643,"extra":null}
+sft_plain_s2 took 401 s; audio 50.0 s; rms 0.1468 ; heard: شب نسید و خانه خاموش عکس تو روی دیوار باز هم بیتو نشستم با دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیوار
