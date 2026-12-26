@@ -1,0 +1,4 @@
+sonnati_no_s51 submit 200 {"data":{"task_id":"5b3095db-6ab6-400e-b782-3e5bae014abf","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313235867,"extra":null}
+sonnati_no_s51 took 2094 s; audio 130.0 s; rms 0.1277 ; heard: موسیقی بیا تا گل برافشانیم اومدر ساغر اندازیم
+sonnati_no_s52 submit 200 {"data":{"task_id":"5087608a-45a5-404b-b202-eadcee307e73","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798315339174,"extra":null}
+sonnati_no_s52 took 1863 s; audio 130.0 s; rms 0.1379 ; heard: بیاتا گو
