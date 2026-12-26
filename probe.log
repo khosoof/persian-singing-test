@@ -1,0 +1,4 @@
+xlsft_shab_m_s30 submit 200 {"data":{"task_id":"6d5e8778-1643-46f9-9b47-f608aad8225d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295323230,"extra":null}
+xlsft_shab_m_s30 took 1075 s; audio 50.0 s; rms 0.1549 ; heard: موسیقی شب رسید و خانه خاموش اکس تو روی دیوار باز هم بی تو نشستم با دلی خیلی
+xlsft_shab_m_s31 submit 200 {"data":{"task_id":"2b0c6f13-641d-4751-b4cc-475a2c795dd6","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798296411254,"extra":null}
+xlsft_shab_m_s31 took 791 s; audio 50.0 s; rms 0.137 ; heard: شب رسید و خانه خاموش عکس تو روی دیوار باز هم بیرد
