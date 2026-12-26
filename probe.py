@@ -35,7 +35,7 @@ def hear(p):
 
 
 def run(name, body, src=None):
-    t = time.time(); body = dict(body, audio_format="flac", thinking=False, use_cot_language=False, batch_size=1)
+    t = time.time(); body = dict(dict(thinking=False), **body, audio_format="flac", use_cot_language=False, batch_size=1)
     with httpx.Client(base_url=U, timeout=600) as c:
         if src:
             r = c.post("/release_task", data={k: str(v).lower() if isinstance(v, bool) else str(v) for k, v in body.items()}, files={"src_audio": ("a.flac", open(src, "rb"), "audio/flac")})
@@ -47,7 +47,7 @@ def run(name, body, src=None):
             time.sleep(10)
             row = (c.post("/query_result", json={"task_id_list": [tid]}).json().get("data") or [{}])[0]
             if row.get("status") in (1, 2): break
-            if time.time() - t > 9500: raise RuntimeError("timeout")
+            if time.time() - t > 14500: raise RuntimeError("timeout")
         if row["status"] == 2: raise RuntimeError("engine failed: " + str(row)[:600])
         res = row["result"]; res = json.loads(res) if isinstance(res, str) else res
         b = c.get(res[0]["file"]).content
@@ -58,35 +58,72 @@ def run(name, body, src=None):
 
 
 PLAIN = """[Verse]
-بیا تا گل برافشانیم و می در ساغر اندازیم
-فلک را سقف بشکافیم و طرحی نو دراندازیم
+شب رسید و خانه خاموش
+عکس تو روی دیوار
+باز هم بی تو نشستم
+با دلی خسته و بیدار
 
 [Chorus]
-اگر غم لشکر انگیزد که خون عاشقان ریزد
-من و ساقی به هم سازیم و بنیادش براندازیم"""
-MARKED = """[Verse]
-بیا تا گُل بَراَفشانیم و مِی دَر ساغَر اَندازیم
-فَلَک را سَقف بِشکافیم و طَرحی نُو دَراَندازیم
+برگرد ای همه جانم
+بی تو من بی‌نشانم
+هر نفس نام تو را
+زیر لب می‌خوانم"""
+EZAFE = PLAIN.replace("عکس تو", "عکسِ تو").replace("روی دیوار", "رویِ دیوار").replace("نام تو", "نامِ تو").replace("زیر لب", "زیرِ لب")
+FULL = """[Verse]
+شَب رِسید و خانِه خاموش
+عَکسِ تُو رویِ دیوار
+باز هَم بی تُو نِشَستَم
+با دِلی خَستِه و بیدار
 
 [Chorus]
-اَگَر غَم لَشکَر اَنگیزَد کِه خونِ عاشِقان ریزَد
-مَن و ساقی بِه هَم سازیم و بُنیادَش بَراَندازیم"""
+بَرگَرد اِی هَمِه جانَم
+بی تُو مَن بی‌نِشانَم
+هَر نَفَس نامِ تُو را
+زیرِ لَب می‌خوانَم"""
 LATIN = """[Verse]
-biyâ tâ gol bar afshânim o mey dar sâghar andâzim
-falak râ saghf beshkâfim o tarhi now dar andâzim
+shab resid o khaane khaamoosh
+akse to rooye divaar
+baaz ham bi to neshastam
+baa deli khaste o bidaar
 
 [Chorus]
-agar gham lashkar angizad ke khune âsheghân rizad
-man o sâghi be ham sâzim o bonyâdash bar andâzim"""
-POP = "modern persian pop ballad, romantic, piano, strings, warm female vocal, vocal up front, clear pronunciation"
-TRAD = "traditional persian music, setar, ney, tombak, expressive male vocal, vocal up front, clear pronunciation"
-base = dict(task_type="text2music", vocal_language="fa", audio_duration=60)
-SETS = {
-    "plain": [("song_plain_female", dict(base, bpm=84, lyrics=PLAIN, prompt=POP, seed=11, use_random_seed=False)), ("song_plain_male", dict(base, bpm=76, lyrics=PLAIN, prompt=TRAD, seed=11, use_random_seed=False))],
-    "marked": [("song_marked_female", dict(base, bpm=84, lyrics=MARKED, prompt=POP, seed=11, use_random_seed=False)), ("song_marked_male", dict(base, bpm=76, lyrics=MARKED, prompt=TRAD, seed=11, use_random_seed=False))],
-    "latin": [("song_latin_female", dict(base, bpm=84, lyrics=LATIN, prompt=POP, seed=11, use_random_seed=False)), ("song_latin_male", dict(base, bpm=76, lyrics=LATIN, prompt=TRAD, seed=11, use_random_seed=False))],
-}
-JOBS = SETS[os.environ["JOBSET"]]
+bargard ey hame jaanam
+bi to man bi neshaanam
+har nafas naame to raa
+zire lab mikhaanam"""
+HAFEZ = """[Verse]
+بیا تا گُل بَراَفشانیم
+و مِی دَر ساغَر اَندازیم
+فَلَک را سَقف بِشکافیم
+و طَرحی نُو دَراَندازیم
+
+[Chorus]
+اَگَر غَم لَشکَر اَنگیزَد
+کِه خونِ عاشِقان ریزَد
+مَن و ساقی بِه هَم سازیم
+و بُنیادَش بَراَندازیم"""
+F = "intimate persian ballad, live acoustic recording, piano and cello, female singer, natural expressive human voice, breathy, emotional, subtle vibrato, vocal dry and up front, slow, clear diction"
+M = "persian acoustic song, live recording, setar and ney, male singer, natural expressive human voice, warm, emotional, vocal dry and up front, slow, clear diction"
+
+
+def J(name, lyr, prompt, seed, **k):
+    return (name, dict(task_type="text2music", vocal_language="fa", audio_duration=50, bpm=72, lyrics=lyr, prompt=prompt, seed=seed, use_random_seed=False, **k))
+
+
+T = {"plain": PLAIN, "ezafe": EZAFE, "full": FULL, "latin": LATIN}
+S = os.environ["JOBSET"]
+kind, key = S.split("-")
+if kind == "turbo":
+    JOBS = [J(f"turbo_{key}_s{i}", T[key], F if i % 2 else M, i) for i in (1, 2, 3, 4)]
+elif kind == "sft":
+    q = dict(inference_steps=50, guidance_scale=7.0, shift=3.0)
+    JOBS = [J(f"sft_{key}_s1", T[key], F, 1, **q), J(f"sft_{key}_s2", T[key], M, 2, **q)]
+elif kind == "sfth":
+    JOBS = [J("sft_hafez_s2", HAFEZ, M, 2, inference_steps=50, guidance_scale=7.0, shift=3.0)]
+elif kind == "xl":
+    JOBS = [J(f"xl_{key}_s{i}", T[key], F if i % 2 else M, i) for i in (1, 2)]
+elif kind == "lm":
+    JOBS = [J(f"lm_{key}_s{i}", T[key], F if i % 2 else M, i, thinking=True, use_cot_caption=False) for i in (1, 2, 3)]
 ok = 0
 for i, (n, b) in enumerate(JOBS):
     try:
