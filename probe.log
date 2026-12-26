@@ -1,0 +1,4 @@
+sonnati_lm_s1 submit 200 {"data":{"task_id":"1963bb63-a749-4182-97c6-03f3c9d991e5","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313300537,"extra":null}
+sonnati_lm_s1 took 2767 s; audio 130.0 s; rms 0.0899 ; heard: بیا تا گل براف شانیم اومه در ساغر اندازیم فلک را سقف بشکافیم
+sonnati_lm_s2 submit 200 {"data":{"task_id":"52eca473-b2a7-4bdd-8c81-e609cbc68512","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316078754,"extra":null}
+sonnati_lm_s2 took 2605 s; audio 130.0 s; rms 0.1135 ; heard: موسیقی
