@@ -1,0 +1,8 @@
+turbo_ezafe_s1 submit 200 {"data":{"task_id":"8ea630d1-e6e1-46bb-a4c8-1310dfbbc5dc","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292798241,"extra":null}
+turbo_ezafe_s1 took 502 s; audio 50.0 s; rms 0.1242 ; heard: بازم بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه
+turbo_ezafe_s2 submit 200 {"data":{"task_id":"4e45a8ee-fa21-40f5-aeca-01ec8798c129","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293332370,"extra":null}
+turbo_ezafe_s2 took 361 s; audio 50.0 s; rms 0.144 ; heard: شب رسید و خانه خاموش هکسه روی دیوار بازم بیتیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه ویدیه
+turbo_ezafe_s3 submit 200 {"data":{"task_id":"3a34f676-fc22-456e-8ec2-dfa15072e18d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293720612,"extra":null}
+turbo_ezafe_s3 took 405 s; audio 50.0 s; rms 0.1334 ; heard: بارگرده همه چونم بیتره
+turbo_ezafe_s4 submit 200 {"data":{"task_id":"3e45c663-33b6-4b30-8d17-c520e1969e3d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294144536,"extra":null}
+turbo_ezafe_s4 took 361 s; audio 50.0 s; rms 0.1404 ; heard: شب رسید
