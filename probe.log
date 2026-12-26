@@ -1,0 +1,4 @@
+electro_no_s51 submit 200 {"data":{"task_id":"52e1681e-28b5-4f08-b658-8db6794a37ec","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313288712,"extra":null}
+electro_no_s51 took 2366 s; audio 130.0 s; rms 0.1541 ; heard: موسیقی باز به ها از راه رسید کوچه پر از عطر یاس چشم تو خندی
+electro_no_s52 submit 200 {"data":{"task_id":"941aebf4-94d7-470e-8865-e1acb4ec286e","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798315665807,"extra":null}
+electro_no_s52 took 2093 s; audio 130.0 s; rms 0.1302 ; heard: باز به هار از راه رسید کوچه پور از عطر یاز چشم تو خندی دو دلم
