@@ -1,0 +1,4 @@
+xl_full_s1 submit 200 {"data":{"task_id":"39e55b78-2e04-43a3-bb13-d2194bf5ab1a","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293638947,"extra":null}
+xl_full_s1 took 484 s; audio 50.0 s; rms 0.1708 ; heard: شب رسیدو خانه خاموش اکس تو روی دیوار اکس تو روی دیوار بار
+xl_full_s2 submit 200 {"data":{"task_id":"0000e963-5b5e-4754-b3f2-2b0d1e13aac1","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294132277,"extra":null}
+xl_full_s2 took 211 s; audio 50.0 s; rms 0.1601 ; heard: شب رسیدون خانه خانوش اکستو روی دیوار باز هم بیتونشستم با دلی خسته و بیدار
