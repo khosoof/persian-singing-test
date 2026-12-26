@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:           15982        1329       13366          40        1624       14652
+Swap:           3071           0        3071
+ 19:23:34 up 2 min,  0 users,  load average: 0.27, 0.18, 0.07
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+runner      1988  3.4  2.5 1732592 422068 ?      Ssl  19:21   0:04 /opt/hca/hosted-compute-agent
+runner      2196 62.8  0.8 274360604 138008 ?    Sl   19:23   0:01 /home/runner/actions-runner/extracted/bin/Runner.Worker spawnclient 142 1
+root        2092  0.5  0.7 1440272 124664 ?      Sl   19:21   0:00 /tmp/provjobd4286839119
