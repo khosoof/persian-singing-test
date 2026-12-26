@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:           15983       11705        2626          32        2028        4277
+Swap:          19455        8024       11431
+ 14:20:48 up 23 min,  0 users,  load average: 2.73, 2.35, 1.82
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+runner      3347  116 68.0 15563204 11141516 ?   SNl  14:02  21:39 /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m acestep.api_server 
+root        1912 12.2  0.6 1440272 105428 ?      Sl   13:57   2:51 /tmp/provjobd459060076
+runner      1978  0.4  0.5 274425532 88772 ?     Sl   13:57   0:06 /home/runner/actions-runner/extracted/bin/Runner.Worker spawnclient 142 1

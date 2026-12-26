@@ -1,0 +1,4 @@
+xl_plain_s1 submit 200 {"data":{"task_id":"643dd4ab-9676-4bcc-959a-695ace221d3f","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293785879,"extra":null}
+xl_plain_s1 took 676 s; audio 50.0 s; rms 0.1658 ; heard: شب رسید و خانه خاموش عکس تو روی دیوار شب رسید و خانه جادم و دوست
+xl_plain_s2 submit 200 {"data":{"task_id":"cdc09eb9-276e-4d12-902f-0590697c333d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294478872,"extra":null}
+xl_plain_s2 took 341 s; audio 50.0 s; rms 0.1488 ; heard: شب رسید و خانه خامش شب رسید و خانه خامش اکس تو روی دیوار باز هم بی تو نشستم با دلی خست و بیدار
