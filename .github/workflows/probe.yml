@@ -5,11 +5,10 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     strategy: { fail-fast: false, matrix: { include: [
-      { set: turbo-plain, model: acestep-v15-turbo }, { set: turbo-ezafe, model: acestep-v15-turbo }, { set: turbo-full, model: acestep-v15-turbo }, { set: turbo-latin, model: acestep-v15-turbo },
-      { set: sft-plain, model: acestep-v15-sft }, { set: sft-full, model: acestep-v15-sft }, { set: sft-latin, model: acestep-v15-sft }, { set: sfth-full, model: acestep-v15-sft },
-      { set: xl-full, model: acestep-v15-xl-turbo, dtype: bfloat16 }, { set: lm-full, model: acestep-v15-turbo, lm: "true" }, { set: lm-plain, model: acestep-v15-turbo, lm: "true" } ] } }
-    timeout-minutes: 340
-    env: { RESULTS: "r2-${{ matrix.set }}", JOBSET: "${{ matrix.set }}", ACESTEP_GENERATION_TIMEOUT: "14000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "${{ matrix.lm || 'false' }}", ACESTEP_LM_BACKEND: pt, ACESTEP_LM_MODEL_PATH: acestep-5Hz-lm-1.7B, ACESTEP_LM_OFFLOAD_TO_CPU: "true", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: "${{ matrix.model }}" }
+      { set: sft-plain, model: acestep-v15-sft }, { set: sft-full, model: acestep-v15-sft }, { set: sfth-full, model: acestep-v15-sft },
+      { set: xl-full, model: acestep-v15-xl-turbo, dtype: bfloat16 }, { set: xl-plain, model: acestep-v15-xl-turbo, dtype: bfloat16 }, { set: lm-full, model: acestep-v15-turbo, lm: "true" }, { set: lm-plain, model: acestep-v15-turbo, lm: "true" } ] } }
+    timeout-minutes: 355
+    env: { RESULTS: "r3-${{ matrix.set }}", JOBSET: "${{ matrix.set }}", ACESTEP_GENERATION_TIMEOUT: "14000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "${{ matrix.lm || 'false' }}", ACESTEP_LM_BACKEND: pt, ACESTEP_LM_MODEL_PATH: acestep-5Hz-lm-1.7B, ACESTEP_LM_OFFLOAD_TO_CPU: "true", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: "${{ matrix.model }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,9 +41,9 @@ jobs:
           export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
           (while sleep 120; do bash publish.sh running; done) &
           PY=$(which python); cd $HOME/ace
-          sudo -E systemd-run --scope -p MemoryMax=13500M -p MemorySwapMax=14G --uid=$(id -u) env PATH="$PATH" HOME="$HOME" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" PYTHONPATH=. nice -n 10 $PY -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &
+          sudo -E systemd-run --scope -p MemoryMax=13500M -p MemorySwapMax=14G --uid=$(id -u) env $(env | grep ^ACESTEP_) PATH="$PATH" HOME="$HOME" LD_LIBRARY_PATH="$LD_LIBRARY_PATH" PYTHONPATH=. nice -n 10 $PY -m acestep.api_server --host 127.0.0.1 --port 8001 > /tmp/ace.log 2>&1 &
           cd $GITHUB_WORKSPACE
           for i in $(seq 1 240); do curl -sf http://127.0.0.1:8001/health > /dev/null && break; pgrep -f acestep.api_server >/dev/null || [ $i -lt 6 ] || { echo "server died"; exit 1; }; sleep 10; done
-          timeout 18000 python probe.py
+          timeout 20000 python probe.py
       - if: always()
         run: bash publish.sh "finished ${{ job.status }}"
