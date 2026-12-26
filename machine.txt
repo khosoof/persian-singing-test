@@ -1,0 +1,10 @@
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+avx512f
+avx512_bf16
+amx_bf16
+4
+               total        used        free      shared  buff/cache   available
+Mem:           15982        1347       13333          40        1638       14634
+Swap:           3071           0        3071
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   59G   86G  41% /
