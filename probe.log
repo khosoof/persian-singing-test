@@ -1,0 +1,6 @@
+lm_plain_s1 submit 200 {"data":{"task_id":"0ff3eac1-2aaf-4f1a-a6df-af395a33b1af","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293805466,"extra":null}
+lm_plain_s1 took 737 s; audio 50.0 s; rms 0.1169 ; heard: شم رسید خانه خاموش عکس تو روی دیوان باز هم بیتونه شستم با توی خسته و بیدان
+lm_plain_s2 submit 200 {"data":{"task_id":"b36e5c6a-f64c-468c-ac4e-6cf914ab8350","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294559441,"extra":null}
+lm_plain_s2 took 690 s; audio 50.0 s; rms 0.1479 ; heard: شب رسید و خانه خاموش عکس تو روی دیوار بازم بی تو نشستم با دلی خست و بی دار برگرده همه جانم بی تو من نشستم
+lm_plain_s3 submit 200 {"data":{"task_id":"b9f83c42-3bf5-4930-818d-827b0b5bbfdf","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295266954,"extra":null}
+lm_plain_s3 took 693 s; audio 50.0 s; rms 0.1343 ; heard: شایر سوید
