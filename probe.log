@@ -1,0 +1,8 @@
+turbo_full_s1 submit 200 {"data":{"task_id":"acf8f806-4d9b-4f2f-a589-a4173b8e1305","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292821299,"extra":null}
+turbo_full_s1 took 405 s; audio 50.0 s; rms 0.1385 ; heard: شب رسید و خانه خاموش عکس تو روی دیوان
+turbo_full_s2 submit 200 {"data":{"task_id":"dd2af777-e547-42e9-83a6-a781deff6c01","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293246427,"extra":null}
+turbo_full_s2 took 341 s; audio 50.0 s; rms 0.1616 ; heard: شب رسید و خانه خموز اکس تو روی دیوان با دلی خسته و بیدار
+turbo_full_s3 submit 200 {"data":{"task_id":"d376e8bf-ceda-418e-869f-601fb6e03c04","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293599897,"extra":null}
+turbo_full_s3 took 331 s; audio 50.0 s; rms 0.1161 ; heard: موسیقی برگرده همه جانم بیتر
+turbo_full_s4 submit 200 {"data":{"task_id":"8728f005-d853-4c7e-8ac4-8f45bdda7fb8","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293944672,"extra":null}
+turbo_full_s4 took 321 s; audio 50.0 s; rms 0.1283 ; heard: PYM JBZ
