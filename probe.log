@@ -1,0 +1,4 @@
+sft_latin_s1 submit 200 {"data":{"task_id":"5acbce73-2f27-4e22-980a-a226cf11ab70","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292780908,"extra":null}
+sft_latin_s1 took 504 s; audio 50.0 s; rms 0.1305 ; heard: هم بیتو نشستم با دلیل خسته و بیدار
+sft_latin_s2 submit 200 {"data":{"task_id":"e90e3c91-90e1-4bf0-844f-fa174afb2654","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293309901,"extra":null}
+sft_latin_s2 took 391 s; audio 50.0 s; rms 0.1545 ; heard: شکر زی دوخانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خانی خان
