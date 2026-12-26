@@ -1,0 +1,3 @@
+turbo_latin_s1 submit 200 {"data":{"task_id":"320d30be-cc68-4f91-bb67-7bb5a7e1b499","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292779015,"extra":null}
+turbo_latin_s1 took 271 s; audio 50.0 s; rms 0.1305 ; heard: هم بی تو نشستم بادلی خست و بیدار
+turbo_latin_s2 submit 200 {"data":{"task_id":"968f185e-c8f1-41bf-9eb2-a4dc52d3af22","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293060701,"extra":null}
