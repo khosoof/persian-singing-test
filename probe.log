@@ -1,0 +1,4 @@
+oudrock_lm_s1 submit 200 {"data":{"task_id":"279b5431-bc32-4ec9-89dc-b75cd59c0ac8","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313271486,"extra":null}
+oudrock_lm_s1 ERROR RuntimeError('engine failed: {\'task_id\': \'279b5431-bc32-4ec9-89dc-b75cd59c0ac8\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798313271, "env": "development", "progress": 0.78973, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+oudrock_lm_s2 submit 200 {"data":{"task_id":"9a1004c4-d245-4310-8520-538495e8dac5","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316875486,"extra":null}
+oudrock_lm_s2 ERROR RuntimeError('engine failed: {\'task_id\': \'9a1004c4-d245-4310-8520-538495e8dac5\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798316875, "env": "development", "progress": 0.5, "stage": "Phase 2: Generating audio codes for 1 items..."}]\', \'status\': 2}')
