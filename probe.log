@@ -1,0 +1,4 @@
+cinema_lm_s51 submit 200 {"data":{"task_id":"8d850c32-76f6-4b7d-b42d-1c28414d212a","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313311965,"extra":null}
+cinema_lm_s51 ERROR RuntimeError('engine failed: {\'task_id\': \'8d850c32-76f6-4b7d-b42d-1c28414d212a\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798313311, "env": "development", "progress": 0.78973, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+cinema_lm_s52 submit 200 {"data":{"task_id":"46769349-1d6a-48e3-910a-3729fa34389f","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316913754,"extra":null}
+cinema_lm_s52 ERROR RuntimeError('engine failed: {\'task_id\': \'46769349-1d6a-48e3-910a-3729fa34389f\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798316913, "env": "development", "progress": 0.5, "stage": "Phase 2: Generating audio codes for 1 items..."}]\', \'status\': 2}')
