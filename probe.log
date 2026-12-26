@@ -1,0 +1,5 @@
+xl_hafez_f_s20 submit 200 {"data":{"task_id":"62d8e98f-6ef6-4984-8f75-f2d4b0a9fb6e","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295303386,"extra":null}
+xl_hafez_f_s20 ERROR RuntimeError('engine failed: {\'task_id\': \'62d8e98f-6ef6-4984-8f75-f2d4b0a9fb6e\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798295303, "env": "development", "progress": 0.78973, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+xl_hafez_f_s21 submit 200 {"data":{"task_id":"b5579c60-8acd-4da4-bac6-0edac598b02a","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798298905164,"extra":null}
+xl_hafez_f_s21 ERROR RuntimeError('engine failed: {\'task_id\': \'b5579c60-8acd-4da4-bac6-0edac598b02a\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798298905, "env": "development", "progress": 0.5201985302974843, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+xl_hafez_f_s22 submit 200 {"data":{"task_id":"e329d9a0-0706-4e27-ad3f-d8f09abe5d13","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798306711208,"extra":null}
