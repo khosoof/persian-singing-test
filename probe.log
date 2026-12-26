@@ -1,0 +1,8 @@
+turbo_plain_s1 submit 200 {"data":{"task_id":"9f1094f8-9a84-4df4-8df4-dc2e5d44a696","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292760351,"extra":null}
+turbo_plain_s1 took 502 s; audio 50.0 s; rms 0.1176 ; heard: باز هم بیتونه شستم با دلی خسته و بیدار
+turbo_plain_s2 submit 200 {"data":{"task_id":"e2b95029-6db8-45bf-8351-56c87fe7eed4","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293289195,"extra":null}
+turbo_plain_s2 took 391 s; audio 50.0 s; rms 0.1468 ; heard: شب نسید و خانه خاموش عکس تو روی دیوار باز هم بیتو نشستم با دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیواری دیوار
+turbo_plain_s3 submit 200 {"data":{"task_id":"be960e45-6a3a-4f3d-90b3-2747c72e053c","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293711307,"extra":null}
+turbo_plain_s3 took 451 s; audio 50.0 s; rms 0.1148 ; heard: موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیماری موسیقی بیم
+turbo_plain_s4 submit 200 {"data":{"task_id":"ac821863-95e1-4ee3-a437-5e666057ed65","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294191623,"extra":null}
+turbo_plain_s4 took 391 s; audio 50.0 s; rms 0.1349 ; heard: شب رسید و خانه خاموش رکس تو روی دیوان بازم بیتونه شیده بیتونه شیده بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بیتونه بی
