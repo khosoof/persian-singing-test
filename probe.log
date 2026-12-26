@@ -1,0 +1,4 @@
+sft_plain_s1 submit 200 {"data":{"task_id":"5a6248fa-18bd-496c-a49e-a68b0e6edab7","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293774244,"extra":null}
+sft_plain_s1 took 1052 s; audio 50.0 s; rms 0.1088 ; heard: شب رسید و خانه خاموش عکس تو روی دیوار باز هم بی تو نشستم با دلی خسته و بیدار
+sft_plain_s2 submit 200 {"data":{"task_id":"13700f3a-2284-4724-ab98-12786558cf0e","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294839775,"extra":null}
+sft_plain_s2 took 941 s; audio 50.0 s; rms 0.151 ; heard: شب رسید و خانه خاموش اکس تو روی دیوار باز هم بی تو نششستم با دلی خسته و بیدار برگرده
