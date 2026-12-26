@@ -1,0 +1,5 @@
+no asr HTTP Error 403: Forbidden
+electro_lm_s1 submit 200 {"data":{"task_id":"96293819-e4da-4932-9de8-7e99978c67ff","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313204744,"extra":null}
+electro_lm_s1 took 2757 s; audio 130.0 s; rms 0.1245 ; heard: 
+electro_lm_s2 submit 200 {"data":{"task_id":"69289366-0fe5-447f-8964-4b673b83f715","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798315963809,"extra":null}
+electro_lm_s2 took 2574 s; audio 130.0 s; rms 0.1303 ; heard: 
