@@ -1,0 +1,4 @@
+xl_full_s1 submit 200 {"data":{"task_id":"e3d50184-3322-4acf-9cf4-183c73c79529","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292838486,"extra":null}
+xl_full_s1 took 501 s; audio 50.0 s; rms 0.1406 ; heard: شب رسید دخان خموش اکس تو روی دیور باز هم به تو نشستم با دلی خست و بیدار برگرد
+xl_full_s2 submit 200 {"data":{"task_id":"4250a7c3-9127-4aef-8d25-7caddd728ad4","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293351278,"extra":null}
+xl_full_s2 took 431 s; audio 50.0 s; rms 0.1375 ; heard: شب رسید و خانه خاموش حکس تو روی دیوان
