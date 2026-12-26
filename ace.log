@@ -1,0 +1,380 @@
+ore.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=0.00GB, max=0.00GB
+2026-12-26 20:19:45.327 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-26 20:19:45.329 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-26 20:19:45.605 +00:00 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+INFO:     127.0.0.1:42380 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 20:19:45.651 +00:00 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-26 20:19:45.888 +00:00 | DEBUG    | acestep.audio_utils:save_audio:339 - [AudioSaver] Fallback soundfile Saved audio to /home/runner/ace/.cache/acestep/tmp/api_audio/8b2d02e3-a850-0ad9-b8b8-607d197ec3a0.flac (flac, 48000Hz)
+INFO:     127.0.0.1:46088 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46088 - "GET /v1/audio?path=%2Fhome%2Frunner%2Face%2F.cache%2Facestep%2Ftmp%2Fapi_audio%2F8b2d02e3-a850-0ad9-b8b8-607d197ec3a0.flac HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46414 - "POST /release_task HTTP/1.1" 200 OK
+2026-12-26 20:20:05.400 +00:00 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=False, use_cot_caption=False, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=False, use_lm=False
+2026-12-26 20:20:05.400 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-26 20:20:05.427 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Fill the audio semantic mask based on the given conditions:
+
+# Caption
+An energetic Persian indie rock anthem built around a gritty, syncopated oud riff. Tight live drums, overdriven bass and choppy electric guitars lock into a restless groove with odd rhythmic accents. A raspy, charismatic male vocal moves from half-spoken verses to a huge, anthemic sing-along chorus with shouted gang vocals. The instrumental break is a fiery duel between oud and distorted guitar over daf and floor toms, followed by a sudden quiet moment before the last explosive chorus. Raw, rebellious, full of surprises, wide stereo live-band sound.
+
+# Metas
+- bpm: 126
+- timesignature: 4
+- keyscale: E minor
+- duration: 130 seconds
+<|endoftext|>
+
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+fa
+
+# Lyric
+[Intro - gritty oud riff]
+
+[Verse 1 - intimate]
+یِک چَمِدان و یِک قَطار
+جادِه‌یِ بی‌اِنتِها
+مَن بِه خُودَم می‌رِسَم
+بَعدِ هِزار ماجَرا
+
+[Pre-Chorus - building energy]
+باد مَرا می‌بَرَد
+تا دِلِ آسِمان
+
+[Chorus - anthemic - shouted gang vocals]
+پَرواز کُن پَرواز کُن
+اَز مَرزِ این دیوارها
+آواز کُن آواز کُن
+دَر گوشِ این بیدارها
+
+[Instrumental Break - oud and distorted guitar duel]
+
+[Verse 2]
+سایِه‌یِ مَن خَستِه بود
+نور مَرا صِدا زَد
+قَلبِ پُر اَز سُکوتَم
+باز بِه دَریا زَد
+
+[Final Chorus - anthemic - shouted gang vocals]
+پَرواز کُن پَرواز کُن
+اَز مَرزِ این دیوارها
+آواز کُن آواز کُن
+دَر گوشِ این بیدارها
+
+[Outro - gritty oud riff]<|endoftext|>
+2026-12-26 20:20:05.505 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-26 20:20:05.518 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+2026-12-26 20:20:05.954 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-26 20:20:05.955 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+2026-12-26 20:20:11.350 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+[API Server] LLM unavailable, auto-disabling: use_cot_caption=True->False, use_cot_language=False->False
+INFO:     127.0.0.1:37022 - "POST /query_result HTTP/1.1" 200 OK
+  0%|          | 0/40 [00:00<?, ?it/s]INFO:     127.0.0.1:58854 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43014 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49252 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38062 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43448 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48706 - "POST /query_result HTTP/1.1" 200 OK
+  2%|2         | 1/40 [01:03<41:29, 63.84s/it]INFO:     127.0.0.1:57316 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58502 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40828 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53456 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46006 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59748 - "POST /query_result HTTP/1.1" 200 OK
+  5%|5         | 2/40 [02:07<40:16, 63.59s/it]INFO:     127.0.0.1:46118 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34090 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53912 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33466 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45884 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45946 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46998 - "POST /query_result HTTP/1.1" 200 OK
+  8%|7         | 3/40 [03:10<39:07, 63.46s/it]INFO:     127.0.0.1:49076 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32932 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52320 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52050 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42726 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43768 - "POST /query_result HTTP/1.1" 200 OK
+ 10%|#         | 4/40 [04:14<38:06, 63.53s/it]INFO:     127.0.0.1:58334 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45638 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50686 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42542 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55414 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58692 - "POST /query_result HTTP/1.1" 200 OK
+ 12%|#2        | 5/40 [05:17<36:59, 63.41s/it]INFO:     127.0.0.1:43164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44978 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59822 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38898 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43688 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45286 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44688 - "POST /query_result HTTP/1.1" 200 OK
+ 15%|#5        | 6/40 [06:20<35:53, 63.33s/it]INFO:     127.0.0.1:57886 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34400 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35082 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41244 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52604 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42142 - "POST /query_result HTTP/1.1" 200 OK
+ 18%|#7        | 7/40 [07:24<34:56, 63.54s/it]INFO:     127.0.0.1:32840 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52920 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47768 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57914 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59238 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38388 - "POST /query_result HTTP/1.1" 200 OK
+ 20%|##        | 8/40 [08:28<33:56, 63.64s/it]INFO:     127.0.0.1:37968 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42408 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55134 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41832 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52572 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54840 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39580 - "POST /query_result HTTP/1.1" 200 OK
+ 22%|##2       | 9/40 [09:31<32:49, 63.53s/it]INFO:     127.0.0.1:34076 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45736 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33140 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36062 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32826 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51510 - "POST /query_result HTTP/1.1" 200 OK
+ 25%|##5       | 10/40 [10:35<31:50, 63.69s/it]INFO:     127.0.0.1:58488 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34542 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45094 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34802 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44346 - "POST /query_result HTTP/1.1" 200 OK
+ 28%|##7       | 11/40 [11:38<30:41, 63.51s/it]INFO:     127.0.0.1:39988 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47388 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35904 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46430 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50858 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57776 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56746 - "POST /query_result HTTP/1.1" 200 OK
+ 30%|###       | 12/40 [12:42<29:39, 63.56s/it]INFO:     127.0.0.1:55826 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60324 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45744 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55174 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40244 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50664 - "POST /query_result HTTP/1.1" 200 OK
+ 32%|###2      | 13/40 [13:45<28:34, 63.48s/it]INFO:     127.0.0.1:48896 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37428 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39848 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45034 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42344 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34350 - "POST /query_result HTTP/1.1" 200 OK
+ 35%|###5      | 14/40 [14:49<27:28, 63.41s/it]INFO:     127.0.0.1:39534 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56588 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38104 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35328 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46772 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41304 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33506 - "POST /query_result HTTP/1.1" 200 OK
+ 38%|###7      | 15/40 [15:52<26:27, 63.49s/it]INFO:     127.0.0.1:48018 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54124 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60792 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33186 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55366 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57262 - "POST /query_result HTTP/1.1" 200 OK
+ 40%|####      | 16/40 [16:55<25:21, 63.42s/it]INFO:     127.0.0.1:36622 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50584 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44874 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40428 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43486 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58476 - "POST /query_result HTTP/1.1" 200 OK
+ 42%|####2     | 17/40 [17:59<24:19, 63.47s/it]INFO:     127.0.0.1:41204 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56912 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37104 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43908 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60150 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50166 - "POST /query_result HTTP/1.1" 200 OK
+ 45%|####5     | 18/40 [19:02<23:11, 63.24s/it]INFO:     127.0.0.1:56632 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42572 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35236 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44890 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42328 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34960 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47782 - "POST /query_result HTTP/1.1" 200 OK
+ 48%|####7     | 19/40 [20:05<22:05, 63.11s/it]INFO:     127.0.0.1:58490 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41602 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46156 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43714 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34736 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54276 - "POST /query_result HTTP/1.1" 200 OK
+ 50%|#####     | 20/40 [21:07<20:56, 62.84s/it]INFO:     127.0.0.1:43254 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47484 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53800 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59642 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55914 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46614 - "POST /query_result HTTP/1.1" 200 OK
+ 52%|#####2    | 21/40 [22:10<19:56, 62.96s/it]INFO:     127.0.0.1:46662 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44424 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37950 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47812 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51688 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "POST /query_result HTTP/1.1" 200 OK
+ 55%|#####5    | 22/40 [23:13<18:53, 62.97s/it]INFO:     127.0.0.1:49672 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41936 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58778 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53838 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33360 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38484 - "POST /query_result HTTP/1.1" 200 OK
+ 57%|#####7    | 23/40 [24:16<17:51, 63.04s/it]INFO:     127.0.0.1:39552 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52230 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37486 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39156 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60614 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47740 - "POST /query_result HTTP/1.1" 200 OK
+ 60%|######    | 24/40 [25:19<16:46, 62.90s/it]INFO:     127.0.0.1:40308 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48552 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59344 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41164 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44462 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43910 - "POST /query_result HTTP/1.1" 200 OK
+ 62%|######2   | 25/40 [26:22<15:42, 62.84s/it]INFO:     127.0.0.1:39848 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56486 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32946 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39528 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59616 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33790 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50042 - "POST /query_result HTTP/1.1" 200 OK
+ 65%|######5   | 26/40 [27:25<14:42, 63.04s/it]INFO:     127.0.0.1:44708 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48124 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55046 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55662 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58336 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33772 - "POST /query_result HTTP/1.1" 200 OK
+ 68%|######7   | 27/40 [28:28<13:40, 63.10s/it]INFO:     127.0.0.1:52760 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56698 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44824 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47388 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54772 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33740 - "POST /query_result HTTP/1.1" 200 OK
+ 70%|#######   | 28/40 [29:32<12:40, 63.35s/it]INFO:     127.0.0.1:55194 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52284 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47068 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33874 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45092 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40092 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46128 - "POST /query_result HTTP/1.1" 200 OK
+ 72%|#######2  | 29/40 [30:35<11:34, 63.17s/it]INFO:     127.0.0.1:42892 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42260 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42642 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54938 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46322 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44250 - "POST /query_result HTTP/1.1" 200 OK
+ 75%|#######5  | 30/40 [31:39<10:33, 63.33s/it]INFO:     127.0.0.1:51210 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33860 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44882 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50996 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58590 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35850 - "POST /query_result HTTP/1.1" 200 OK
+ 78%|#######7  | 31/40 [32:41<09:28, 63.14s/it]INFO:     127.0.0.1:47078 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52268 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42122 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38812 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40910 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42526 - "POST /query_result HTTP/1.1" 200 OK
+ 80%|########  | 32/40 [33:45<08:25, 63.16s/it]INFO:     127.0.0.1:50518 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46376 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40892 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48550 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35588 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40224 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53048 - "POST /query_result HTTP/1.1" 200 OK
+ 82%|########2 | 33/40 [34:48<07:22, 63.24s/it]INFO:     127.0.0.1:59298 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51316 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47332 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58724 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48312 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54166 - "POST /query_result HTTP/1.1" 200 OK
+ 85%|########5 | 34/40 [35:52<06:20, 63.37s/it]INFO:     127.0.0.1:46170 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53948 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47626 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46114 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36366 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50374 - "POST /query_result HTTP/1.1" 200 OK
+ 88%|########7 | 35/40 [36:56<05:17, 63.59s/it]INFO:     127.0.0.1:50680 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52252 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56172 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41252 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33826 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43410 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42980 - "POST /query_result HTTP/1.1" 200 OK
+ 90%|######### | 36/40 [37:59<04:13, 63.34s/it]INFO:     127.0.0.1:34968 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33308 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44056 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38270 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58866 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52980 - "POST /query_result HTTP/1.1" 200 OK
+ 92%|#########2| 37/40 [39:01<03:09, 63.20s/it]INFO:     127.0.0.1:58500 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40272 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46320 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41868 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39484 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42990 - "POST /query_result HTTP/1.1" 200 OK
+ 95%|#########5| 38/40 [40:05<02:06, 63.46s/it]INFO:     127.0.0.1:37068 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36828 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36182 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53984 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43458 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41114 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47578 - "POST /query_result HTTP/1.1" 200 OK
+ 98%|#########7| 39/40 [41:09<01:03, 63.45s/it]INFO:     127.0.0.1:40804 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39978 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38076 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55042 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34818 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41236 - "POST /query_result HTTP/1.1" 200 OK
+100%|##########| 40/40 [42:12<00:00, 63.38s/it]100%|##########| 40/40 [42:12<00:00, 63.31s/it]
+2026-12-26 21:02:28.120 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:42 - [generate_music] Model generation completed. Decoding latents...
+2026-12-26 21:02:28.120 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 3250, 64]), dtype=torch.bfloat16
+2026-12-26 21:02:28.121 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 4.181311130523682, 'diffusion_time_cost': 2532.574867248535, 'diffusion_per_step_time_cost': 63.31437168121338, 'total_time_cost': 2536.756178379059, 'offload_time_cost': 0.0}
+2026-12-26 21:02:28.121 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-26 21:02:28.122 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=0.00GB, max=0.00GB
+2026-12-26 21:02:28.122 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 0.00 GB
+2026-12-26 21:02:28.122 +00:00 | WARNING  | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:159 - [generate_music] Only 0.00 GB free VRAM; auto-enabling CPU VAE decode
+2026-12-26 21:02:28.122 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:165 - [generate_music] Moving VAE to CPU for decode (ACESTEP_VAE_ON_CPU=1)...
+2026-12-26 21:02:28.123 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-26 21:02:28.124 +00:00 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=256, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 3250])
+INFO:     127.0.0.1:49526 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47976 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55046 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40932 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40120 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45682 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46186 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42680 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37106 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41178 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46912 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60734 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54724 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38174 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59438 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38022 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52134 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42616 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40472 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55952 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32860 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34430 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52178 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47824 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53328 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49444 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59444 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53746 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40696 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 21:07:27.073 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:190 - [generate_music] Restoring VAE to original device after CPU decode path...
+2026-12-26 21:07:27.082 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=0.00GB, max=0.00GB
+2026-12-26 21:07:28.285 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-26 21:07:28.286 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-26 21:07:28.532 +00:00 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-26 21:07:28.578 +00:00 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-26 21:07:28.830 +00:00 | DEBUG    | acestep.audio_utils:save_audio:339 - [AudioSaver] Fallback soundfile Saved audio to /home/runner/ace/.cache/acestep/tmp/api_audio/1043e8b0-2f77-1c19-d36f-f6fc6f2726f0.flac (flac, 48000Hz)
+INFO:     127.0.0.1:35464 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35464 - "GET /v1/audio?path=%2Fhome%2Frunner%2Face%2F.cache%2Facestep%2Ftmp%2Fapi_audio%2F1043e8b0-2f77-1c19-d36f-f6fc6f2726f0.flac HTTP/1.1" 200 OK

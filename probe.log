@@ -1,0 +1,4 @@
+oudrock_no_s1 submit 200 {"data":{"task_id":"4e24c37c-028b-4c07-b02f-3a0ac2f99992","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313179109,"extra":null}
+oudrock_no_s1 took 3218 s; audio 130.0 s; rms 0.1459 ; heard: PYM JBZ
+oudrock_no_s2 submit 200 {"data":{"task_id":"3e01a737-459b-4ecc-8ff0-3bd736581cb5","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316405399,"extra":null}
+oudrock_no_s2 took 2849 s; audio 130.0 s; rms 0.1432 ; heard: موسیقی
