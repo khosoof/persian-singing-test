@@ -1,0 +1,10 @@
+Model name:                              Intel(R) Xeon(R) 6975P-C
+avx512f
+avx512_bf16
+amx_bf16
+4
+               total        used        free      shared  buff/cache   available
+Mem:           15700        1316       13089          41        1625       14383
+Swap:           3071           0        3071
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   56G   90G  39% /
