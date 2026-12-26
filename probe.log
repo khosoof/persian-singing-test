@@ -1,0 +1,4 @@
+cinema_no_s51 submit 200 {"data":{"task_id":"0c716d15-6f80-463f-9116-f062a9356a35","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798313254754,"extra":null}
+cinema_no_s51 ERROR RuntimeError('engine failed: {\'task_id\': \'0c716d15-6f80-463f-9116-f062a9356a35\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798313254, "env": "development", "progress": 0.78973, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
+cinema_no_s52 submit 200 {"data":{"task_id":"eb8c3b8a-9e5a-4fee-bb1f-0d7e22489d52","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798316863624,"extra":null}
+cinema_no_s52 ERROR RuntimeError('engine failed: {\'task_id\': \'eb8c3b8a-9e5a-4fee-bb1f-0d7e22489d52\', \'result\': \'[{"file": "", "wave": "", "status": 0, "create_time": 1798316863, "env": "development", "progress": 0.6647905655837245, "stage": "Generating music (batch size: 1)..."}]\', \'status\': 2}')
