@@ -1,0 +1,8 @@
+Model name:                              Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+avx512f
+4
+               total        used        free      shared  buff/cache   available
+Mem:           15982        1360       13317          40        1643       14621
+Swap:           3071           0        3071
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   59G   86G  41% /

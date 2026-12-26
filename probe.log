@@ -1,0 +1,6 @@
+lm_full_s1 submit 200 {"data":{"task_id":"53a18c9d-9f2d-4a4b-b793-5271cb859ed5","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293716185,"extra":null}
+lm_full_s1 took 817 s; audio 50.0 s; rms 0.1445 ; heard: شم رسید خانه خاموش حکس تو روی دیوار بازم بیتونه
+lm_full_s2 submit 200 {"data":{"task_id":"dbe1cab7-1365-4f8c-bdfd-2a183771fd7e","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798294551960,"extra":null}
+lm_full_s2 took 716 s; audio 50.0 s; rms 0.1376 ; heard: شب رسید خانه خاموش اکس تو روی دیوان بازم بی تو نشستم با دلی خست و بیدار برگرد همه جانم
+lm_full_s3 submit 200 {"data":{"task_id":"130fe907-149f-42f5-88d8-0e15e7cbb205","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295286682,"extra":null}
+lm_full_s3 took 706 s; audio 50.0 s; rms 0.1587 ; heard: شب رسید و خان خاموش عکس تو روی دیوار

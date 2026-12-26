@@ -1,0 +1,323 @@
+e.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-26 14:20:36.815 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+# Caption
+persian acoustic song, live recording, setar and ney, male singer, natural expressive human voice, warm, emotional, vocal dry and up front, slow, clear diction
+
+# Metas
+- bpm: 72
+- timesignature: 2
+- keyscale: C minor
+- duration: 50 seconds
+<|endoftext|>
+
+2026-12-26 14:20:36.816 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-26 14:20:36.816 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+fa
+
+# Lyric
+[Verse]
+شَب رِسید و خانِه خاموش
+عَکسِ تُو رویِ دیوار
+باز هَم بی تُو نِشَستَم
+با دِلی خَستِه و بیدار
+
+[Chorus]
+بَرگَرد اِی هَمِه جانَم
+بی تُو مَن بی‌نِشانَم
+هَر نَفَس نامِ تُو را
+زیرِ لَب می‌خوانَم<|endoftext|>
+2026-12-26 14:20:36.816 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-26 14:20:36.863 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+INFO:     127.0.0.1:47564 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54524 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57066 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:21:03.607 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-26 14:21:03.610 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+INFO:     127.0.0.1:60850 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52662 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:21:30.742 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+Using precomputed LM hints
+INFO:     127.0.0.1:40276 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:21:34.208 +00:00 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+Using precomputed LM hints
+INFO:     127.0.0.1:40626 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48666 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50070 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37962 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60874 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51558 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33808 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53022 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47594 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32972 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46492 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56838 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40892 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42006 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36202 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60070 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38164 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:24:24.275 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:42 - [generate_music] Model generation completed. Decoding latents...
+2026-12-26 14:24:24.280 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1250, 64]), dtype=torch.float32
+2026-12-26 14:24:24.280 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 3.4638781547546387, 'diffusion_time_cost': 170.06007480621338, 'diffusion_per_step_time_cost': 21.257509350776672, 'total_time_cost': 173.52395296096802, 'offload_time_cost': 0.0}
+2026-12-26 14:24:24.290 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-26 14:24:24.310 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=0.00GB, max=0.00GB
+2026-12-26 14:24:24.311 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 0.00 GB
+2026-12-26 14:24:24.311 +00:00 | WARNING  | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:159 - [generate_music] Only 0.00 GB free VRAM; auto-enabling CPU VAE decode
+2026-12-26 14:24:24.311 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:165 - [generate_music] Moving VAE to CPU for decode (ACESTEP_VAE_ON_CPU=1)...
+2026-12-26 14:24:24.339 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-26 14:24:24.340 +00:00 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=256, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1250])
+INFO:     127.0.0.1:59704 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39264 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45834 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46608 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47972 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38470 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35846 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59924 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48318 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33322 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59176 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38876 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57482 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46628 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42116 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51088 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:27:28.444 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:190 - [generate_music] Restoring VAE to original device after CPU decode path...
+2026-12-26 14:27:28.451 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=0.00GB, max=0.00GB
+INFO:     127.0.0.1:51284 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:27:36.858 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-26 14:27:36.859 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-26 14:27:37.213 +00:00 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=1.0000, Target=-1.0dB
+2026-12-26 14:27:37.235 +00:00 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-26 14:27:37.387 +00:00 | DEBUG    | acestep.audio_utils:save_audio:339 - [AudioSaver] Fallback soundfile Saved audio to /home/runner/ace/.cache/acestep/tmp/api_audio/5b24dd3e-e306-d74e-e46d-9903e4b7fe41.flac (flac, 48000Hz)
+INFO:     127.0.0.1:34686 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34686 - "GET /v1/audio?path=%2Fhome%2Frunner%2Face%2F.cache%2Facestep%2Ftmp%2Fapi_audio%2F5b24dd3e-e306-d74e-e46d-9903e4b7fe41.flac HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36254 - "POST /release_task HTTP/1.1" 200 OK
+2026-12-26 14:28:06.684 +00:00 | INFO     | acestep.inference:generate_music:662 - [generate_music] LLM usage decision: thinking=True, use_cot_caption=False, use_cot_language=False, use_cot_metas=True, need_lm_for_cot=True, llm_initialized=True, use_lm=True
+2026-12-26 14:28:06.684 +00:00 | INFO     | acestep.inference:generate_music:720 - LM chunk 1/1 (infer_type=llm_dit) (size: 1, seeds: [3])
+2026-12-26 14:28:06.685 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1371 - Phase 1: Generating CoT metadata...
+2026-12-26 14:28:06.694 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1377 - generate_with_stop_condition: formatted_prompt=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+intimate persian ballad, live acoustic recording, piano and cello, female singer, natural expressive human voice, breathy, emotional, subtle vibrato, vocal dry and up front, slow, clear diction
+
+# Lyric
+[Verse]
+شَب رِسید و خانِه خاموش
+عَکسِ تُو رویِ دیوار
+باز هَم بی تُو نِشَستَم
+با دِلی خَستِه و بیدار
+
+[Chorus]
+بَرگَرد اِی هَمِه جانَم
+بی تُو مَن بی‌نِشانَم
+هَر نَفَس نامِ تُو را
+زیرِ لَب می‌خوانَم
+<|im_end|>
+<|im_start|>assistant
+
+INFO:     127.0.0.1:51648 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53274 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33084 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43490 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37066 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40662 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38254 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48638 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45352 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:29:45.968 +00:00 | DEBUG    | acestep.llm_inference:parse_lm_output:2813 - Debug output text: <think>
+bpm: 72
+duration: 50
+keyscale: C minor
+timesignature: 2
+<|im_end|>
+2026-12-26 14:29:45.968 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1422 - Phase 1 completed in 99.28s. Generated metadata: ['bpm', 'duration', 'keyscale', 'timesignature']
+2026-12-26 14:29:45.968 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1482 - Phase 2: Generating audio codes...
+2026-12-26 14:29:45.974 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1490 - generate_with_stop_condition: formatted_prompt_with_cot=<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+# Caption
+intimate persian ballad, live acoustic recording, piano and cello, female singer, natural expressive human voice, breathy, emotional, subtle vibrato, vocal dry and up front, slow, clear diction
+
+# Lyric
+[Verse]
+شَب رِسید و خانِه خاموش
+عَکسِ تُو رویِ دیوار
+باز هَم بی تُو نِشَستَم
+با دِلی خَستِه و بیدار
+
+[Chorus]
+بَرگَرد اِی هَمِه جانَم
+بی تُو مَن بی‌نِشانَم
+هَر نَفَس نامِ تُو را
+زیرِ لَب می‌خوانَم
+<|im_end|>
+<|im_start|>assistant
+<think>
+bpm: 72
+duration: 50
+keyscale: C minor
+timesignature: 2
+</think>
+
+
+2026-12-26 14:29:45.997 +00:00 | INFO     | acestep.llm_inference:_build_unconditional_prompt:395 - CFG unconditional prompt (phase=codes, is_batch=False, negative_prompt='NO USER INPUT'):
+<|im_start|>system
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+<|im_end|>
+<|im_start|>user
+NO USER INPUT<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+
+INFO:     127.0.0.1:54092 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38142 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49168 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55292 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48950 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36394 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60706 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48226 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34652 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45904 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54852 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38416 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52610 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53190 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35396 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53480 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:32:35.301 +00:00 | DEBUG    | acestep.llm_inference:parse_lm_output:2813 - Debug output text: <|audio_code_5607|><|audio_code_13263|><|audio_code_39887|><|audio_code_10725|><|audio_code_40903|><|audio_code_24039|><|audio_code_4942|><|audio_code_49406|><|audio_code_3084|><|audio_code_15906|><|audio_code_31598|><|audio_code_39623|><|audio_code_12663|><|audio_code_6359|><|audio_code_53415|><|audio_code_13839|><|audio_code_22247|><|audio_code_45711|><|audio_code_21655|><|audio_code_58439|><|audio_code_13423|><|audio_code_58671|><|audio_code_49605|><|audio_code_32690|><|audio_code_5387|><|audio_code_309|><|audio_code_49405|><|audio_code_11042|><|audio_code_12738|><|audio_code_12746|><|audio_code_49600|><|audio_code_9657|><|audio_code_63482|><|audio_code_58314|><|audio_code_57282|><|audio_code_52169|><|audio_code_62914|><|audio_code_31216|><|audio_code_24007|><|audio_code_13255|><|audio_code_15303|><|audio_code_50124|><|audio_code_1935|><|audio_code_8319|><|audio_code_62590|><|audio_code_4661|><|audio_code_16058|><|audio_code_50656|><|audio_code_2263|><|audio_code_45767|><|audio_code_50767|><|audio_code_57863|><|audio_code_8188|><|audio_code_37592|><|audio_code_63540|><|audio_code_62119|><|audio_code_20231|><|audio_code_18591|><|audio_code_15975|><|audio_code_18991|><|audio_code_18991|><|audio_code_18479|><|audio_code_18991|><|audio_code_18991|><|audio_code_18515|><|audio_code_39599|><|audio_code_15975|><|audio_code_25383|><|audio_code_58623|><|audio_code_42255|><|audio_code_63927|><|audio_code_3967|><|audio_code_55943|><|audio_code_3319|><|audio_code_53447|><|audio_code_46871|><|audio_code_20919|><|audio_code_36679|><|audio_code_38284|><|audio_code_23500|><|audio_code_1991|><|audio_code_2359|><|audio_code_44411|><|audio_code_5107|><|audio_code_55190|><|audio_code_11077|><|audio_code_26583|><|audio_code_28119|><|audio_code_49103|><|audio_code_39374|><|audio_code_15831|><|audio_code_16151|><|audio_code_7110|><|audio_code_43303|><|audio_code_1479|><|audio_code_12695|><|audio_code_18647|><|audio_code_18719|><|audio_code_14727|><|audio_code_43303|><|audio_code_23599|><|audio_code_9911|><|audio_code_33239|><|audio_code_63271|><|audio_code_27711|><|audio_code_60087|><|audio_code_10000|><|audio_code_10608|><|audio_code_10049|><|audio_code_33728|><|audio_code_26562|><|audio_code_52696|><|audio_code_58344|><|audio_code_45488|><|audio_code_10096|><|audio_code_24002|><|audio_code_2448|><|audio_code_27120|><|audio_code_26568|><|audio_code_13817|><|audio_code_22513|><|audio_code_22511|><|audio_code_15343|><|audio_code_37327|><|audio_code_13253|><|audio_code_41663|><|audio_code_36303|><|audio_code_18749|><|audio_code_39882|><|audio_code_22896|><|audio_code_15144|><|audio_code_45775|><|audio_code_53279|><|audio_code_18639|><|audio_code_55772|><|audio_code_37836|><|audio_code_46810|><|audio_code_53515|><|audio_code_27770|><|audio_code_52793|><|audio_code_23652|><|audio_code_56905|><|audio_code_4678|><|audio_code_55416|><|audio_code_11364|><|audio_code_2576|><|audio_code_56378|><|audio_code_1587|><|audio_code_30217|><|audio_code_26396|><|audio_code_25582|><|audio_code_17863|><|audio_code_25543|><|audio_code_61428|><|audio_code_21358|><|audio_code_983|><|audio_code_1711|><|audio_code_29790|><|audio_code_37403|><|audio_code_31703|><|audio_code_42791|><|audio_code_46056|><|audio_code_18420|><|audio_code_14295|><|audio_code_20862|><|audio_code_11727|><|audio_code_25822|><|audio_code_63|><|audio_code_12023|><|audio_code_42654|><|audio_code_28678|><|audio_code_10367|><|audio_code_11959|><|audio_code_12375|><|audio_code_41085|><|audio_code_16191|><|audio_code_43460|><|audio_code_29513|><|audio_code_51185|><|audio_code_61313|><|audio_code_12738|><|audio_code_4559|><|audio_code_8143|><|audio_code_28039|><|audio_code_20427|><|audio_code_57938|><|audio_code_25208|><|audio_code_52647|><|audio_code_3247|><|audio_code_15327|><|audio_code_39746|><|audio_code_31695|><|audio_code_1991|><|audio_code_1952|><|audio_code_27547|><|audio_code_24107|><|audio_code_23497|><|audio_code_18551|><|audio_code_50687|><|audio_code_10221|><|audio_code_30662|><|audio_code_36317|><|audio_code_24487|><|audio_code_30204|><|audio_code_43463|><|audio_code_11119|><|audio_code_43005|><|audio_code_43462|><|audio_code_11695|><|audio_code_17398|><|audio_code_42439|><|audio_code_36822|><|audio_code_23983|><|audio_code_13799|><|audio_code_38855|><|audio_code_2533|><|audio_code_24015|><|audio_code_12708|><|audio_code_35960|><|audio_code_48558|><|audio_code_15846|><|audio_code_38311|><|audio_code_29061|><|audio_code_13287|><|audio_code_48176|><|audio_code_3082|><|audio_code_37947|><|audio_code_9223|><|audio_code_30792|><|audio_code_53288|><|audio_code_44552|><|audio_code_38440|><|audio_code_33302|><|audio_code_14351|><|audio_code_32783|><|audio_code_559|><|audio_code_63519|><|audio_code_15919|><|audio_code_4303|><|audio_code_14375|><|audio_code_42511|><|audio_code_18567|><|audio_code_44247|><|audio_code_3544|><|audio_code_23547|><|audio_code_10143|><|audio_code_7215|><|audio_code_42246|><|audio_code_25446|><|audio_code_25446|><|im_end|>
+2026-12-26 14:32:35.301 +00:00 | INFO     | acestep.llm_inference:generate_with_stop_condition:1650 - Phase 2 completed in 169.33s. Generated 250 audio codes
+2026-12-26 14:32:35.303 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:313 - [generate_music] Turbo model detected: overriding guidance_scale 7.0 -> 1.0 (turbo does not use CFG).
+2026-12-26 14:32:35.303 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:329 - [generate_music] Starting generation...
+2026-12-26 14:32:35.304 +00:00 | INFO     | acestep.core.generation.handler.generate_music:generate_music:332 - [generate_music] Preparing inputs...
+2026-12-26 14:32:35.306 +00:00 | INFO     | acestep.core.generation.handler.generate_music_request:_prepare_reference_and_source_audio:204 - [generate_music] cover task: no src_audio but audio codes provided, proceeding with codes
+2026-12-26 14:32:35.325 +00:00 | INFO     | acestep.core.generation.handler.conditioning_target:_prepare_target_latents_and_wavs:78 - [generate_music] Decoding audio codes for item 0...
+INFO:     127.0.0.1:51816 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:32:40.153 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_precomputed_lm_hints:31 - [generate_music] Decoding audio codes for LM hints for item 0...
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:119 - 
+======================================================================
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:120 - 🔍 [DEBUG] DiT TEXT ENCODER INPUT (Inference)
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:121 - ======================================================================
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:122 - text_prompt:
+# Instruction
+Generate audio semantic tokens based on the given conditions:
+
+# Caption
+intimate persian ballad, live acoustic recording, piano and cello, female singer, natural expressive human voice, breathy, emotional, subtle vibrato, vocal dry and up front, slow, clear diction
+
+# Metas
+- bpm: 72
+- timesignature: 2
+- keyscale: C minor
+- duration: 50 seconds
+<|endoftext|>
+
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:123 - ======================================================================
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:124 - lyrics_text:
+# Languages
+fa
+
+# Lyric
+[Verse]
+شَب رِسید و خانِه خاموش
+عَکسِ تُو رویِ دیوار
+باز هَم بی تُو نِشَستَم
+با دِلی خَستِه و بیدار
+
+[Chorus]
+بَرگَرد اِی هَمِه جانَم
+بی تُو مَن بی‌نِشانَم
+هَر نَفَس نامِ تُو را
+زیرِ لَب می‌خوانَم<|endoftext|>
+2026-12-26 14:32:42.072 +00:00 | INFO     | acestep.core.generation.handler.conditioning_text:_prepare_text_conditioning_inputs:125 - ======================================================================
+
+2026-12-26 14:32:42.093 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:110 - [preprocess_batch] Inferring prompt embeddings...
+INFO:     127.0.0.1:44058 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57470 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45348 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:33:09.323 +00:00 | INFO     | acestep.core.generation.handler.conditioning_embed:preprocess_batch:113 - [preprocess_batch] Inferring lyric embeddings...
+2026-12-26 14:33:09.327 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:173 - [service_generate] Generating audio... (DiT backend: PyTorch (cpu))
+INFO:     127.0.0.1:48400 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43546 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:33:36.596 +00:00 | INFO     | acestep.core.generation.handler.service_generate_execute:_execute_service_generate_diffusion:276 - [service_generate] DiT diffusion via PyTorch (cpu)...
+Using precomputed LM hints
+INFO:     127.0.0.1:47116 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:33:39.435 +00:00 | INFO     | acestep.models.common.dcw_correction:__init__:98 - [DCW] Active — mode=double, scaler=0.0500, high_scaler=0.0200, wavelet='haar'
+Using precomputed LM hints
+INFO:     127.0.0.1:50068 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41834 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56314 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51554 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55366 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34308 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55994 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49868 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59496 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48482 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33504 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47306 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50066 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44658 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41608 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51000 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38200 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:36:27.870 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:42 - [generate_music] Model generation completed. Decoding latents...
+2026-12-26 14:36:27.873 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:64 - [generate_music] pred_latents: torch.Size([1, 1250, 64]), dtype=torch.float32
+2026-12-26 14:36:27.873 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_prepare_generate_music_decode_state:65 - [generate_music] time_costs: {'encoder_time_cost': 2.8370821475982666, 'diffusion_time_cost': 168.42646765708923, 'diffusion_per_step_time_cost': 21.053308457136154, 'total_time_cost': 171.2635498046875, 'offload_time_cost': 0.0}
+2026-12-26 14:36:27.880 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:127 - [generate_music] Decoding latents with VAE...
+2026-12-26 14:36:27.887 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:136 - [generate_music] Before VAE decode: allocated=0.00GB, max=0.00GB
+2026-12-26 14:36:27.887 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:154 - [generate_music] Effective free VRAM before VAE decode: 0.00 GB
+2026-12-26 14:36:27.888 +00:00 | WARNING  | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:159 - [generate_music] Only 0.00 GB free VRAM; auto-enabling CPU VAE decode
+2026-12-26 14:36:27.888 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:165 - [generate_music] Moving VAE to CPU for decode (ACESTEP_VAE_ON_CPU=1)...
+2026-12-26 14:36:27.899 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:172 - [generate_music] Using tiled VAE decode to reduce VRAM usage...
+2026-12-26 14:36:27.899 +00:00 | INFO     | acestep.core.generation.handler.vae_decode:tiled_decode:56 - [tiled_decode] chunk_size=256, offload_wav_to_cpu=True, latents_shape=torch.Size([1, 64, 1250])
+INFO:     127.0.0.1:55116 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42612 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58274 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38368 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45740 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54392 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58176 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51440 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58492 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56798 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49400 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54140 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36232 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38320 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48854 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53610 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:39:34.674 +00:00 | INFO     | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:190 - [generate_music] Restoring VAE to original device after CPU decode path...
+2026-12-26 14:39:34.681 +00:00 | DEBUG    | acestep.core.generation.handler.generate_music_decode:_decode_generate_music_pred_latents:193 - [generate_music] After VAE decode: allocated=0.00GB, max=0.00GB
+INFO:     127.0.0.1:48124 - "POST /query_result HTTP/1.1" 200 OK
+2026-12-26 14:39:41.725 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:38 - [generate_music] VAE decode completed. Preparing audio tensors...
+2026-12-26 14:39:41.726 +00:00 | INFO     | acestep.core.generation.handler.generate_music_payload:_build_generate_music_success_payload:50 - [generate_music] Done! Generated 1 audio tensors.
+2026-12-26 14:39:42.089 +00:00 | INFO     | acestep.inference:generate_music:1002 - [Normalization] Audio 0 BEFORE: Peak=0.9614, Target=-1.0dB
+2026-12-26 14:39:42.111 +00:00 | INFO     | acestep.inference:generate_music:1007 - [Normalization] Audio 0 AFTER: Peak=0.8913
+2026-12-26 14:39:42.255 +00:00 | DEBUG    | acestep.audio_utils:save_audio:339 - [AudioSaver] Fallback soundfile Saved audio to /home/runner/ace/.cache/acestep/tmp/api_audio/2f5fc619-2734-0f19-c186-f21a117e5ac9.flac (flac, 48000Hz)
+INFO:     127.0.0.1:40368 - "POST /query_result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40368 - "GET /v1/audio?path=%2Fhome%2Frunner%2Face%2F.cache%2Facestep%2Ftmp%2Fapi_audio%2F2f5fc619-2734-0f19-c186-f21a117e5ac9.flac HTTP/1.1" 200 OK
