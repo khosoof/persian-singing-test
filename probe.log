@@ -1,0 +1,4 @@
+sft_full_s1 submit 200 {"data":{"task_id":"1007516a-76ec-43ba-885c-f980a7ba689d","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798292840361,"extra":null}
+sft_full_s1 took 422 s; audio 50.0 s; rms 0.1385 ; heard: شب رسید و خان خاموش عکس تو روی دیوان
+sft_full_s2 submit 200 {"data":{"task_id":"313d8c3c-a87b-4df7-8230-3ed9d14238b5","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798293278164,"extra":null}
+sft_full_s2 took 251 s; audio 50.0 s; rms 0.1616 ; heard: شب رسید و خانه خموز عکس تو روی دیوان با دلی خسته و بیدار
