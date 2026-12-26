@@ -5,10 +5,20 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     strategy: { fail-fast: false, matrix: { include: [
-      { set: sft-plain, model: acestep-v15-sft }, { set: sft-full, model: acestep-v15-sft }, { set: sfth-full, model: acestep-v15-sft },
-      { set: xl-full, model: acestep-v15-xl-turbo, dtype: bfloat16 }, { set: xl-plain, model: acestep-v15-xl-turbo, dtype: bfloat16 }, { set: lm-full, model: acestep-v15-turbo, lm: "true" }, { set: lm-plain, model: acestep-v15-turbo, lm: "true" } ] } }
+      { set: xl-shab-f-10, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-shab-f-20, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-shab-m-10, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-shab-m-20, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-hafez-f-10, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-hafez-f-20, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-hafez-m-10, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xl-hafez-m-20, model: acestep-v15-xl-turbo, dtype: bfloat16 },
+      { set: xlsft-shab-f-30, model: acestep-v15-xl-sft, dtype: bfloat16 },
+      { set: xlsft-hafez-m-30, model: acestep-v15-xl-sft, dtype: bfloat16 },
+      { set: xlsft-shab-m-30, model: acestep-v15-xl-sft, dtype: bfloat16 },
+      { set: xlsft-hafez-f-30, model: acestep-v15-xl-sft, dtype: bfloat16 } ] } }
     timeout-minutes: 355
-    env: { RESULTS: "r3-${{ matrix.set }}", JOBSET: "${{ matrix.set }}", ACESTEP_GENERATION_TIMEOUT: "14000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "${{ matrix.lm || 'false' }}", ACESTEP_LM_BACKEND: pt, ACESTEP_LM_MODEL_PATH: acestep-5Hz-lm-1.7B, ACESTEP_LM_OFFLOAD_TO_CPU: "true", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: "${{ matrix.model }}" }
+    env: { RESULTS: "r4-${{ matrix.set }}", JOBSET: "${{ matrix.set }}", ACESTEP_GENERATION_TIMEOUT: "14000", TOKEN: "${{ github.token }}", ACESTEP_INIT_LLM: "${{ matrix.lm || 'false' }}", ACESTEP_LM_BACKEND: pt, ACESTEP_LM_MODEL_PATH: acestep-5Hz-lm-1.7B, ACESTEP_LM_OFFLOAD_TO_CPU: "true", ACESTEP_DEVICE: cpu, ACESTEP_DOWNLOAD_SOURCE: huggingface, ACESTEP_CONFIG_PATH: "${{ matrix.model }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

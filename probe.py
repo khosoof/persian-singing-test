@@ -111,19 +111,15 @@ def J(name, lyr, prompt, seed, **k):
 
 
 T = {"plain": PLAIN, "ezafe": EZAFE, "full": FULL, "latin": LATIN}
-S = os.environ["JOBSET"]
-kind, key = S.split("-")
-if kind == "turbo":
-    JOBS = [J(f"turbo_{key}_s{i}", T[key], F if i % 2 else M, i) for i in (1, 2, 3, 4)]
-elif kind == "sft":
-    q = dict(inference_steps=50, guidance_scale=7.0, shift=3.0)
-    JOBS = [J(f"sft_{key}_s1", T[key], F, 1, **q), J(f"sft_{key}_s2", T[key], M, 2, **q)]
-elif kind == "sfth":
-    JOBS = [J("sft_hafez_s2", HAFEZ, M, 2, inference_steps=50, guidance_scale=7.0, shift=3.0)]
-elif kind == "xl":
-    JOBS = [J(f"xl_{key}_s{i}", T[key], F if i % 2 else M, i) for i in (1, 2)]
-elif kind == "lm":
-    JOBS = [J(f"lm_{key}_s{i}", T[key], F if i % 2 else M, i, thinking=True, use_cot_caption=False) for i in (1, 2, 3)]
+FP = "emotional persian pop ballad, real human female singer, studio recording, close-mic vocal, breath sounds, natural vibrato and dynamics, piano, cello, acoustic guitar, clear diction"
+MP = "persian traditional fusion, real human male singer, warm baritone, close-mic vocal, breath sounds, natural vibrato and tahrir, setar, ney, soft percussion, clear diction"
+L = {"shab": FULL, "hafez": HAFEZ}
+kind, lyr, voice, seed0 = os.environ["JOBSET"].split("-")
+P = FP if voice == "f" else MP
+if kind == "xl":
+    JOBS = [J(f"xl_{lyr}_{voice}_s{i}", L[lyr], P, i) for i in range(int(seed0), int(seed0) + 6)]
+else:
+    JOBS = [J(f"xlsft_{lyr}_{voice}_s{i}", L[lyr], P, i, inference_steps=40, guidance_scale=6.0, shift=3.0) for i in range(int(seed0), int(seed0) + 2)]
 ok = 0
 for i, (n, b) in enumerate(JOBS):
     try:
