@@ -1,0 +1,12 @@
+xl_shab_f_s10 submit 200 {"data":{"task_id":"6baf8692-8c2e-487d-a107-cc39a6dd00df","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295264062,"extra":null}
+xl_shab_f_s10 took 401 s; audio 50.0 s; rms 0.1651 ; heard: شب رسید و خانه خاموش اکس تو روی دیوار باز هم بی تو نشستم با دلی خسته و بی دار برگرد
+xl_shab_f_s11 submit 200 {"data":{"task_id":"8fdb1530-6892-4dac-a7f3-87fe03521ec3","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295676609,"extra":null}
+xl_shab_f_s11 took 181 s; audio 50.0 s; rms 0.1729 ; heard: شب رسید و خانه خاموش عکس تو روی دیوار باز هم بی تو نشستم با دری خسته و بی دار
+xl_shab_f_s12 submit 200 {"data":{"task_id":"9b38c65d-5f0c-460b-a955-26825b4bdc6a","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798295867951,"extra":null}
+xl_shab_f_s12 took 191 s; audio 50.0 s; rms 0.1373 ; heard: PYM JBZ
+xl_shab_f_s13 submit 200 {"data":{"task_id":"487bc402-7fbb-4bbe-bcd2-9e671b413e23","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798296065824,"extra":null}
+xl_shab_f_s13 took 191 s; audio 50.0 s; rms 0.1653 ; heard: شب رسید و خانه خاموش اکس تو روی دیوار باز هم بیتونه شستم با دلی خسته و بید
+xl_shab_f_s14 submit 200 {"data":{"task_id":"ce6d9ffb-60c4-4b08-a00b-578b6746c6b3","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798296266405,"extra":null}
+xl_shab_f_s14 took 181 s; audio 50.0 s; rms 0.1668 ; heard: شب رسید و خانه خاموش اکس تو روی دیوار باز هم بی تو نشستم با دلی خسته و بیدار
+xl_shab_f_s15 submit 200 {"data":{"task_id":"83f27c6f-4067-4e89-ab16-6fe7939ecd8f","status":"queued","queue_position":1},"code":200,"error":null,"timestamp":1798296457145,"extra":null}
+xl_shab_f_s15 took 181 s; audio 50.0 s; rms 0.1435 ; heard: PYM JBZ
