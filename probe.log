@@ -1,0 +1,7 @@
+$ ffmpeg -v error -y -i svc/src_popshad.mp3 -ss 30 -t 45 -ar 44100 /tmp/w/song.wav -> 0 0 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m demucs -n htdemucs_ft --two-stems vocals -o /tmp/w/d /tmp/w/song.wav -> 0 91 s
+$ ffmpeg -v error -y -i svc/ref_reza.flac -ac 1 -t 15 /tmp/w/reza.wav -> 0 0 s
+reza median f0 song 341 ref 105 shift -12
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -c import sys;from preprocess.tools.f0_extraction import F0Extractor as F;e=F('pretrained -> 0 5 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m cli.inference_svc --device cpu --model_path pretrained_models/SoulX-Singer/model-svc.p -> 0 791 s
+OK popshad soulx reza
