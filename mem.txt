@@ -1,0 +1,8 @@
+               total        used        free      shared  buff/cache   available
+Mem:           15982        5086        2636          50        8654       10895
+Swap:           3071           0        3071
+ 06:48:43 up  3:20,  0 users,  load average: 2.11, 2.05, 1.91
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+runner      5472  148 22.9 4738736 3750084 ?     Rl   06:26  33:16 /opt/hostedtoolcache/Python/3.10.22/x64/bin/python inference.py --source 
+runner      3623  0.2  4.9 1248684 806588 ?      Sl   03:31   0:33 python svc/run.py
+runner      2179  0.2  1.2 274559280 211544 ?    Sl   03:28   0:31 /home/runner/actions-runner/extracted/bin/Runner.Worker spawnclient 142 1
