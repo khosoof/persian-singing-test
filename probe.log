@@ -1,0 +1,6 @@
+$ ffmpeg -v error -y -i svc/src_popshad.mp3 -ss 30 -t 45 -ar 44100 /tmp/w/song.wav -> 0 0 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m demucs -n htdemucs_ft --two-stems vocals -o /tmp/w/d /tmp/w/song.wav -> 0 105 s
+$ ffmpeg -v error -y -i svc/ref_reza.flac -ac 1 -t 15 /tmp/w/reza.wav -> 0 0 s
+reza median f0 song 341 ref 105 shift -12
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python inference.py --source /tmp/w/d/htdemucs_ft/song/vocals.wav --target /tmp/w/reza.wav --out -> 0 1180 s
+OK popshad seed reza
