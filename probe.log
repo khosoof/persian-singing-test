@@ -1,0 +1,12 @@
+$ ffmpeg -v error -y -i svc/src_sonnati.mp3 -ar 44100 /tmp/w/song.wav -> 0 0 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m demucs -n htdemucs_ft --two-stems vocals -o /tmp/w/d /tmp/w/song.wav -> 0 210 s
+$ ffmpeg -v error -y -i svc/ref_reza.flac -ac 1 -t 25 /tmp/w/reza.wav -> 0 0 s
+reza median f0 song 196 ref 103 shift 0
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -c import sys;from preprocess.tools.f0_extraction import F0Extractor as F;e=F('pretrained -> 0 10 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m cli.inference_svc --device cpu --model_path pretrained_models/SoulX-Singer/model-svc.p -> 0 5659 s
+OK sonnati soulx reza
+$ ffmpeg -v error -y -i svc/ref_amir.flac -ac 1 -t 25 /tmp/w/amir.wav -> 0 0 s
+amir median f0 song 196 ref 136 shift 0
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -c import sys;from preprocess.tools.f0_extraction import F0Extractor as F;e=F('pretrained -> 0 10 s
+$ /opt/hostedtoolcache/Python/3.10.22/x64/bin/python -m cli.inference_svc --device cpu --model_path pretrained_models/SoulX-Singer/model-svc.p -> 0 5366 s
+OK sonnati soulx amir
